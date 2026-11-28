@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-11-28T08:53:57.838432+00:00",
-  "total_stories": 517,
+  "generated_at": "2026-11-28T19:54:20.163598+00:00",
+  "total_stories": 521,
   "stories": [
+    {
+      "id": 1450342,
+      "slug": "bhogi",
+      "title": "Bhogi \u0928\u0947 \u0938\u093f\u0928\u0947\u092e\u093e\u0918\u0930\u094b\u0902 \u092e\u0947\u0902 \u092e\u091a\u093e\u092f\u093e \u0924\u0939\u0932\u0915\u093e: 3 \u0935\u091c\u0939\u0947\u0902 \u091c\u093f\u0928\u0915\u0940 \u0935\u091c\u0939 \u0938\u0947 \u0926\u0930\u094d\u0936\u0915 \u092c\u093e\u0930-\u092c\u093e\u0930 \u0926\u0947\u0916 \u0930\u0939\u0947 \u0939\u0948\u0902 \ud83e\udd2f",
+      "url": "https://cinematicbites.com/stories/bhogi/",
+      "category": "trending",
+      "release_date": "2026-11-27",
+      "rating": 0.0
+    },
+    {
+      "id": 278196,
+      "slug": "the-summer-hikaru-died",
+      "title": "The Summer Hikaru Died Ending Explained: The Entity Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-summer-hikaru-died/",
+      "category": "netflix_hits",
+      "release_date": "2025-07-06",
+      "rating": 8.2
+    },
+    {
+      "id": 207484,
+      "slug": "outlander-blood-of-my-blood",
+      "title": "Outlander Blood of My Blood Ending: Secret Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/outlander-blood-of-my-blood/",
+      "category": "streaming_charts",
+      "release_date": "2025-08-08",
+      "rating": 8.7
+    },
+    {
+      "id": 1280115,
+      "slug": "way-of-the-warrior-kid",
+      "title": "Why The Final Scene in Way of the Warrior Kid Left Audiences In Complete",
+      "url": "https://cinematicbites.com/stories/way-of-the-warrior-kid/",
+      "category": "trending",
+      "release_date": "2026-11-24",
+      "rating": 7.5
+    },
     {
       "id": 250923,
       "slug": "nobody-wants-this",

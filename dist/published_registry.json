@@ -3106,5 +3106,29 @@
     "published_at": "2026-11-28T08:43:53Z",
     "modified_at": "2026-11-28T08:43:53Z",
     "category": "ott_blockbusters"
+  },
+  "bhogi": {
+    "title": "Bhogi",
+    "published_at": "2026-11-28T19:42:11Z",
+    "modified_at": "2026-11-28T19:42:11Z",
+    "category": "trending"
+  },
+  "the-summer-hikaru-died": {
+    "title": "The Summer Hikaru Died",
+    "published_at": "2026-11-28T19:42:11Z",
+    "modified_at": "2026-11-28T19:42:11Z",
+    "category": "netflix_hits"
+  },
+  "outlander-blood-of-my-blood": {
+    "title": "Outlander: Blood of My Blood",
+    "published_at": "2026-11-28T19:42:11Z",
+    "modified_at": "2026-11-28T19:42:11Z",
+    "category": "streaming_charts"
+  },
+  "way-of-the-warrior-kid": {
+    "title": "Way of the Warrior Kid",
+    "published_at": "2026-11-28T19:42:11Z",
+    "modified_at": "2026-11-28T19:42:11Z",
+    "category": "trending"
   }
 }
