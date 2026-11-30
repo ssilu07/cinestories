@@ -3130,5 +3130,29 @@
     "published_at": "2026-11-28T19:42:11Z",
     "modified_at": "2026-11-28T19:42:11Z",
     "category": "trending"
+  },
+  "the-rainmaker": {
+    "title": "The Rainmaker",
+    "published_at": "2026-11-30T09:35:28Z",
+    "modified_at": "2026-11-30T09:35:28Z",
+    "category": "netflix_hits"
+  },
+  "nine-to-six": {
+    "title": "Nine to Six",
+    "published_at": "2026-11-30T09:35:28Z",
+    "modified_at": "2026-11-30T09:35:28Z",
+    "category": "streaming_charts"
+  },
+  "the-melody-of-love": {
+    "title": "The Melody of Love",
+    "published_at": "2026-11-30T09:35:28Z",
+    "modified_at": "2026-11-30T09:35:28Z",
+    "category": "trending"
+  },
+  "war-of-the-worlds": {
+    "title": "War of the Worlds",
+    "published_at": "2026-11-30T09:35:28Z",
+    "modified_at": "2026-11-30T09:35:28Z",
+    "category": "ott_blockbusters"
   }
 }

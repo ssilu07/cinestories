@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-11-28T19:54:20.163598+00:00",
-  "total_stories": 521,
+  "generated_at": "2026-11-30T09:38:29.664515+00:00",
+  "total_stories": 525,
   "stories": [
+    {
+      "id": 256711,
+      "slug": "the-rainmaker",
+      "title": "Who Really Pulled The Trigger in The Rainmaker? 3 Clues You Missed \ud83d\udd75\ufe0f\u200d\u2642\ufe0f",
+      "url": "https://cinematicbites.com/stories/the-rainmaker/",
+      "category": "netflix_hits",
+      "release_date": "2025-08-15",
+      "rating": 7.8
+    },
+    {
+      "id": 310209,
+      "slug": "nine-to-six",
+      "title": "The 1 Insane Clue In Nine to Six That Flips The Whole Plot Around \ud83d\udd75\ufe0f\u200d\u2642\ufe0f",
+      "url": "https://cinematicbites.com/stories/nine-to-six/",
+      "category": "streaming_charts",
+      "release_date": "2026-11-25",
+      "rating": 6.5
+    },
+    {
+      "id": 274660,
+      "slug": "the-melody-of-love",
+      "title": "The Melody of Love Season Finale Shock: What That Final Stinger Really M",
+      "url": "https://cinematicbites.com/stories/the-melody-of-love/",
+      "category": "trending",
+      "release_date": "2026-11-29",
+      "rating": 8.0
+    },
+    {
+      "id": 755898,
+      "slug": "war-of-the-worlds",
+      "title": "The Horrific True Story Behind War of the Worlds: What They Kept Secret ",
+      "url": "https://cinematicbites.com/stories/war-of-the-worlds/",
+      "category": "ott_blockbusters",
+      "release_date": "2025-07-29",
+      "rating": 4.0
+    },
     {
       "id": 1450342,
       "slug": "bhogi",
