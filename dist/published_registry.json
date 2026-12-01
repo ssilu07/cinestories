@@ -3154,5 +3154,29 @@
     "published_at": "2026-11-30T09:35:28Z",
     "modified_at": "2026-11-30T09:35:28Z",
     "category": "ott_blockbusters"
+  },
+  "deepika-padukone": {
+    "title": "Deepika Padukone",
+    "published_at": "2026-12-01T01:25:47Z",
+    "modified_at": "2026-12-01T01:25:47Z",
+    "category": "trending"
+  },
+  "yash": {
+    "title": "Yash",
+    "published_at": "2026-12-01T01:25:47Z",
+    "modified_at": "2026-12-01T01:25:47Z",
+    "category": "trending"
+  },
+  "trinity": {
+    "title": "Trinity",
+    "published_at": "2026-12-01T01:25:47Z",
+    "modified_at": "2026-12-01T01:25:47Z",
+    "category": "trending"
+  },
+  "sakamoto-days": {
+    "title": "SAKAMOTO DAYS",
+    "published_at": "2026-12-01T01:25:47Z",
+    "modified_at": "2026-12-01T01:25:47Z",
+    "category": "netflix_hits"
   }
 }

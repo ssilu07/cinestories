@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-11-30T09:38:29.664515+00:00",
-  "total_stories": 525,
+  "generated_at": "2026-12-01T01:30:03.787604+00:00",
+  "total_stories": 529,
   "stories": [
+    {
+      "id": 53975,
+      "slug": "deepika-padukone",
+      "title": "Deepika Padukone \u0915\u0947 \u0935\u093e\u092f\u0930\u0932 \u0935\u0940\u0921\u093f\u092f\u094b \u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u093e \u0905\u0938\u0932\u0940 \u0938\u091a: \u0915\u094d\u092f\u093e \u092f\u0947 \u0938\u093f\u0930\u094d\u092b \u0921\u094d\u0930\u093e\u092e\u093e \u0925\u093e \u092f\u093e \u0915\u0941\u091b \u0914\u0930? \ud83e\udd2b",
+      "url": "https://cinematicbites.com/stories/deepika-padukone/",
+      "category": "trending",
+      "release_date": "2026-12-01",
+      "rating": 8.6
+    },
+    {
+      "id": 1293681,
+      "slug": "yash",
+      "title": "Yash \u0915\u0947 \u0935\u093e\u092f\u0930\u0932 \u0935\u0940\u0921\u093f\u092f\u094b \u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u093e \u0905\u0938\u0932\u0940 \u0938\u091a: \u0915\u094d\u092f\u093e \u092f\u0947 \u0938\u093f\u0930\u094d\u092b \u0921\u094d\u0930\u093e\u092e\u093e \u0925\u093e \u092f\u093e \u0915\u0941\u091b \u0914\u0930? \ud83e\udd2b",
+      "url": "https://cinematicbites.com/stories/yash/",
+      "category": "trending",
+      "release_date": "2026-12-01",
+      "rating": 8.6
+    },
+    {
+      "id": 294607,
+      "slug": "trinity",
+      "title": "Trinity: \u0917\u0942\u0917\u0932 \u092a\u0930 \u0905\u091a\u093e\u0928\u0915 \u0938\u0930\u094d\u091a \u092e\u0947\u0902 \u0906\u092f\u093e 500% \u0915\u093e \u0909\u091b\u093e\u0932! \u091c\u093e\u0928\u093f\u090f \u0907\u0938\u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u0940 \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \ud83c\udf7f",
+      "url": "https://cinematicbites.com/stories/trinity/",
+      "category": "trending",
+      "release_date": "2026-12-01",
+      "rating": 0.0
+    },
+    {
+      "id": 207332,
+      "slug": "sakamoto-days",
+      "title": "SAKAMOTO DAYS Season 2 Secrets: Why The Showrunners Kept This Hidden \ud83d\udd25",
+      "url": "https://cinematicbites.com/stories/sakamoto-days/",
+      "category": "netflix_hits",
+      "release_date": "2025-01-11",
+      "rating": 8.0
+    },
     {
       "id": 256711,
       "slug": "the-rainmaker",
