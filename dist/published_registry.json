@@ -3178,5 +3178,29 @@
     "published_at": "2026-12-01T01:25:47Z",
     "modified_at": "2026-12-01T01:25:47Z",
     "category": "netflix_hits"
+  },
+  "oscar-return-of-the-mammoth": {
+    "title": "Oscar: Return of the Mammoth",
+    "published_at": "2026-12-02T10:23:51Z",
+    "modified_at": "2026-12-02T10:23:51Z",
+    "category": "trending"
+  },
+  "shraddha-kapoor": {
+    "title": "Shraddha Kapoor",
+    "published_at": "2026-12-02T10:23:51Z",
+    "modified_at": "2026-12-02T10:23:51Z",
+    "category": "trending"
+  },
+  "samantha-oups": {
+    "title": "Samantha oups !",
+    "published_at": "2026-12-02T10:23:51Z",
+    "modified_at": "2026-12-02T10:23:51Z",
+    "category": "trending"
+  },
+  "nosferatu-the-vampyre": {
+    "title": "Nosferatu the Vampyre",
+    "published_at": "2026-12-02T10:23:51Z",
+    "modified_at": "2026-12-02T10:23:51Z",
+    "category": "trending"
   }
 }
