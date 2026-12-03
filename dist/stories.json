@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-02T10:26:08.008884+00:00",
-  "total_stories": 533,
+  "generated_at": "2026-12-03T14:44:25.318633+00:00",
+  "total_stories": 537,
   "stories": [
+    {
+      "id": 61499,
+      "slug": "marry-me",
+      "title": "marry \u0915\u094b \u0932\u0947\u0915\u0930 \u0905\u091a\u093e\u0928\u0915 \u0915\u094d\u092f\u094b\u0902 \u092e\u091a\u093e \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u092a\u0930 \u092c\u0935\u093e\u0932? \u0935\u094b 3 \u0905\u0928\u0938\u0941\u0928\u0947 \u0916\u0941\u0932\u093e\u0938\u0947 \u091c\u094b \u0906\u092a\u0915\u094b \u0939\u093f\u0932\u093e \u0926\u0947\u0902\u0917\u0947 \ud83d\udea8",
+      "url": "https://cinematicbites.com/stories/marry-me/",
+      "category": "trending",
+      "release_date": "2014-10-14",
+      "rating": 5.9
+    },
+    {
+      "id": 1770242,
+      "slug": "disturbed",
+      "title": "Disturbed \u092a\u0930 \u092c\u0921\u093c\u093e \u0916\u0941\u0932\u093e\u0938\u093e: \u0938\u094b\u0936\u0932 \u092e\u0940\u0921\u093f\u092f\u093e \u092a\u0930 \u0915\u094d\u092f\u094b\u0902 \u091f\u094d\u0930\u0947\u0902\u0921 \u0915\u0930 \u0930\u0939\u093e \u0939\u0948 \u092f\u0947 \u0938\u0928\u0938\u0928\u0940\u0916\u0947\u091c \u092e\u093e\u092e\u0932\u093e? \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/disturbed/",
+      "category": "trending",
+      "release_date": "2026-09-24",
+      "rating": 0.0
+    },
+    {
+      "id": 271607,
+      "slug": "the-fragrant-flower-blooms-with-dignity",
+      "title": "The Fragrant Flower Blooms with Dignity Ending Decoded: The Chilling Clu",
+      "url": "https://cinematicbites.com/stories/the-fragrant-flower-blooms-with-dignity/",
+      "category": "netflix_hits",
+      "release_date": "2025-07-06",
+      "rating": 8.7
+    },
+    {
+      "id": 130853,
+      "slug": "bad-monkey",
+      "title": "What Really Happened In That Final Scene Of Bad Monkey? Decoded \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/bad-monkey/",
+      "category": "streaming_charts",
+      "release_date": "2024-08-13",
+      "rating": 7.2
+    },
     {
       "id": 1284777,
       "slug": "oscar-return-of-the-mammoth",
