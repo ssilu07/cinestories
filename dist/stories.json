@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-05T08:59:37.539393+00:00",
-  "total_stories": 545,
+  "generated_at": "2026-12-05T20:09:08.132291+00:00",
+  "total_stories": 549,
   "stories": [
+    {
+      "id": 1291608,
+      "slug": "dhurandhar",
+      "title": "Dhurandhar Ending Explained: The Climax Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/dhurandhar/",
+      "category": "trending",
+      "release_date": "2025-12-05",
+      "rating": 7.3
+    },
+    {
+      "id": 306762,
+      "slug": "love-through-a-prism",
+      "title": "Love Through a Prism Season 2 Secrets: Why The Showrunners Kept This Hid",
+      "url": "https://cinematicbites.com/stories/love-through-a-prism/",
+      "category": "netflix_hits",
+      "release_date": "2026-01-15",
+      "rating": 9.0
+    },
+    {
+      "id": 218347,
+      "slug": "sweetpea",
+      "title": "Sweetpea Ending Explained: The Climax Twist & Killer Truth \u26a1",
+      "url": "https://cinematicbites.com/stories/sweetpea/",
+      "category": "streaming_charts",
+      "release_date": "2024-10-10",
+      "rating": 7.5
+    },
+    {
+      "id": 1379537,
+      "slug": "the-gallerist",
+      "title": "The Gallerist Ending Explained: Corpse Art Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-gallerist/",
+      "category": "trending",
+      "release_date": "2026-12-04",
+      "rating": 6.3
+    },
     {
       "id": 237045,
       "slug": "prabhas",

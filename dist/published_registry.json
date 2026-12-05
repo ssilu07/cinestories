@@ -3274,5 +3274,29 @@
     "published_at": "2026-12-05T08:52:13Z",
     "modified_at": "2026-12-05T08:52:13Z",
     "category": "streaming_charts"
+  },
+  "dhurandhar": {
+    "title": "Dhurandhar",
+    "published_at": "2026-12-05T20:03:00Z",
+    "modified_at": "2026-12-05T20:03:00Z",
+    "category": "trending"
+  },
+  "love-through-a-prism": {
+    "title": "Love Through a Prism",
+    "published_at": "2026-12-05T20:03:00Z",
+    "modified_at": "2026-12-05T20:03:00Z",
+    "category": "netflix_hits"
+  },
+  "sweetpea": {
+    "title": "Sweetpea",
+    "published_at": "2026-12-05T20:03:00Z",
+    "modified_at": "2026-12-05T20:03:00Z",
+    "category": "streaming_charts"
+  },
+  "the-gallerist": {
+    "title": "The Gallerist",
+    "published_at": "2026-12-05T20:03:00Z",
+    "modified_at": "2026-12-05T20:03:00Z",
+    "category": "trending"
   }
 }
