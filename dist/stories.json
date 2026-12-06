@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-05T20:09:08.132291+00:00",
-  "total_stories": 549,
+  "generated_at": "2026-12-06T08:45:20.501724+00:00",
+  "total_stories": 553,
   "stories": [
+    {
+      "id": 322099,
+      "slug": "karuththamma",
+      "title": "Karuththamma Ending Explained: The Climax Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/karuththamma/",
+      "category": "trending",
+      "release_date": "1994-11-03",
+      "rating": 6.2
+    },
+    {
+      "id": 64410,
+      "slug": "the-anupam-kher-show",
+      "title": "The Anupam Kher Show Secrets: Raw Celeb Confessions Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-anupam-kher-show/",
+      "category": "trending",
+      "release_date": "2014-07-06",
+      "rating": 7.3
+    },
+    {
+      "id": 1395627,
+      "slug": "vrushakarma",
+      "title": "Vrushakarma Ending Explained: Royal Bloodline Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/vrushakarma/",
+      "category": "trending",
+      "release_date": "2026-12-03",
+      "rating": 6.5
+    },
+    {
+      "id": 35070,
+      "slug": "akshay-kumar",
+      "title": "Akshay Kumar \u092a\u0930 \u092c\u0921\u093c\u093e \u0916\u0941\u0932\u093e\u0938\u093e: \u0938\u094b\u0936\u0932 \u092e\u0940\u0921\u093f\u092f\u093e \u092a\u0930 \u0915\u094d\u092f\u094b\u0902 \u091f\u094d\u0930\u0947\u0902\u0921 \u0915\u0930 \u0930\u0939\u093e \u0939\u0948 \u092f\u0947 \u0938\u0928\u0938\u0928\u0940\u0916\u0947\u091c \u092e\u093e\u092e\u0932\u093e? \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/akshay-kumar/",
+      "category": "trending",
+      "release_date": "2026-12-06",
+      "rating": 8.6
+    },
     {
       "id": 1291608,
       "slug": "dhurandhar",
