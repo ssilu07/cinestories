@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-08T01:33:07.776730+00:00",
-  "total_stories": 557,
+  "generated_at": "2026-12-08T23:23:57.651765+00:00",
+  "total_stories": 561,
   "stories": [
+    {
+      "id": 1647396,
+      "slug": "castration-movie-documentary-anthology-i-you-had-to-be-there",
+      "title": "You Had To Be There Ending: The 7-Hour Epic Chaos Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/castration-movie-documentary-anthology-i-you-had-to-be-there/",
+      "category": "trending",
+      "release_date": "2026-03-01",
+      "rating": 0.0
+    },
+    {
+      "id": 1755291,
+      "slug": "naza",
+      "title": "NAZA Ending Explained: Key Clues & Investigative Findings Decoded",
+      "url": "https://cinematicbites.com/stories/naza/",
+      "category": "trending",
+      "release_date": "2026-09-25",
+      "rating": 8.0
+    },
+    {
+      "id": 236994,
+      "slug": "dragon-ball-daima",
+      "title": "Dragon Ball DAIMA Ending Explained: Demon Realm Secrets Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/dragon-ball-daima/",
+      "category": "netflix_hits",
+      "release_date": "2024-10-11",
+      "rating": 8.2
+    },
+    {
+      "id": 302987,
+      "slug": "gift",
+      "title": "Gift Ending Explained: Coach's Vision Twist & Season 2 Clues \u26a1",
+      "url": "https://cinematicbites.com/stories/gift/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-05",
+      "rating": 2.0
+    },
     {
       "id": 1282622,
       "slug": "top-10-must",
