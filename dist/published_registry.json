@@ -3322,5 +3322,29 @@
     "published_at": "2026-12-06T08:38:23Z",
     "modified_at": "2026-12-06T08:38:23Z",
     "category": "trending"
+  },
+  "top-10-must": {
+    "title": "Top 10 Must",
+    "published_at": "2026-12-08T01:32:19Z",
+    "modified_at": "2026-12-08T01:32:19Z",
+    "category": "trending"
+  },
+  "mahesh-babu": {
+    "title": "Mahesh Babu",
+    "published_at": "2026-12-08T01:32:19Z",
+    "modified_at": "2026-12-08T01:32:19Z",
+    "category": "trending"
+  },
+  "rising-impact": {
+    "title": "Rising Impact",
+    "published_at": "2026-12-08T01:32:19Z",
+    "modified_at": "2026-12-08T01:32:19Z",
+    "category": "netflix_hits"
+  },
+  "sacred-jewel": {
+    "title": "Sacred Jewel",
+    "published_at": "2026-12-08T01:32:19Z",
+    "modified_at": "2026-12-08T01:32:19Z",
+    "category": "streaming_charts"
   }
 }
