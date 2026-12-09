@@ -3370,5 +3370,29 @@
     "published_at": "2026-12-08T23:17:04Z",
     "modified_at": "2026-12-08T23:17:04Z",
     "category": "streaming_charts"
+  },
+  "godzilla-x-kong-supernova": {
+    "title": "Godzilla x Kong: Supernova",
+    "published_at": "2026-12-09T12:26:45Z",
+    "modified_at": "2026-12-09T12:26:45Z",
+    "category": "trending"
+  },
+  "katrina-kaif": {
+    "title": "Katrina Kaif",
+    "published_at": "2026-12-09T12:26:45Z",
+    "modified_at": "2026-12-09T12:26:45Z",
+    "category": "trending"
+  },
+  "harry-potter-and-the-goblet-of-fire": {
+    "title": "Harry Potter and the Goblet of Fire",
+    "published_at": "2026-12-09T12:26:45Z",
+    "modified_at": "2026-12-09T12:26:45Z",
+    "category": "trending"
+  },
+  "fairy-tail-100-years-quest": {
+    "title": "FAIRY TAIL 100 YEARS QUEST",
+    "published_at": "2026-12-09T12:26:45Z",
+    "modified_at": "2026-12-09T12:26:45Z",
+    "category": "netflix_hits"
   }
 }

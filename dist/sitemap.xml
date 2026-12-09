@@ -2,101 +2,141 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://cinematicbites.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="hi" href="https://cinematicbites.com/hi/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/discover/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="hi" href="https://cinematicbites.com/hi/discover/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/discover/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/discover/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/about/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="hi" href="https://cinematicbites.com/hi/about/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/about/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/about/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/editorial/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="hi" href="https://cinematicbites.com/hi/editorial/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/editorial/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/editorial/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/privacy/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="hi" href="https://cinematicbites.com/hi/privacy/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/privacy/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/privacy/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/terms/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="hi" href="https://cinematicbites.com/hi/terms/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/terms/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/terms/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/contact/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="hi" href="https://cinematicbites.com/hi/contact/" />
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/contact/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/contact/" />
+  </url>
+  <url>
+    <loc>https://cinematicbites.com/articles/godzilla-x-kong-supernova/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w1280/tX8Gsxo27CenSqrbFiIBp9UyI64.jpg</image:loc>
+      <image:title>Godzilla x Kong: गूगल पर अचानक सर्च में आया 500% का उछाल! जानिए इसके पीछे क Feature Still</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cinematicbites.com/articles/katrina-kaif/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w1280/sgf60uAPn95lBAcSX9eQE8bKxTb.jpg</image:loc>
+      <image:title>Katrina Kaif पर बड़ा खुलासा: सोशल मीडिया पर क्यों ट्रेंड कर रहा है ये सनसनी Feature Still</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cinematicbites.com/articles/harry-potter-and-the-goblet-of-fire/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w1280/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg</image:loc>
+      <image:title>Harry Potter And ट्रेलर के फ्रेम 44 में वो खौफनाक संकेत, जिसे 99% लोग देखने Feature Still</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cinematicbites.com/articles/fairy-tail-100-years-quest/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w1280/fEo1HO7iuVi8BT9lFhm2XjDvAXr.jpg</image:loc>
+      <image:title>FAIRY TAIL 100 YEARS QUEST Ending Decoded: The Chilling Clue 99% Of View Feature Still</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cinematicbites.com/articles/castration-movie-documentary-anthology-i-you-had-to-be-there/</loc>
@@ -5720,7 +5760,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/panchayat-season-3/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/panchayat-season-3/" />
@@ -5731,7 +5771,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/mirzapur-season-3/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/mirzapur-season-3/" />
@@ -5742,7 +5782,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/stree-2/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/stree-2/" />
@@ -5753,7 +5793,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/kalki-2898-ad/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/kalki-2898-ad/" />
@@ -5764,7 +5804,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/sector-36/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/sector-36/" />
@@ -5775,7 +5815,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/do-patti/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/do-patti/" />
@@ -5786,7 +5826,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/devara-part-1/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/devara-part-1/" />
@@ -5797,7 +5837,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/pushpa-2-the-rule/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/pushpa-2-the-rule/" />
@@ -5808,7 +5848,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/squid-game-season-2/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/squid-game-season-2/" />
@@ -5819,13 +5859,53 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/articles/singham-again/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/articles/singham-again/" />
     <image:image>
       <image:loc>https://image.tmdb.org/t/p/w1280/lexEx0B4WDOXGfqPTj4R8FCrE7H.jpg</image:loc>
       <image:title>रोहित शेट्टी का रामायण कनेक्शन! सिंघम अगेन: कॉप यूनिवर्स का महा-क्लाइमेक्स और सलमान का चुलबुल कैमियो Feature Still</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cinematicbites.com/stories/godzilla-x-kong-supernova/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w1280/vlnziaIsWbmNuEYNiDE4UOkYOPG.jpg</image:loc>
+      <image:title>Godzilla x Kong: गूगल पर अचानक सर्च में आया 500% का उछाल! जानिए इसके पीछे की असली वजह 🍿 Feature Still</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cinematicbites.com/stories/katrina-kaif/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w1280/qwZM9VC8Ubi6RNRa9RGa3kWnmAD.jpg</image:loc>
+      <image:title>Katrina Kaif पर बड़ा खुलासा: सोशल मीडिया पर क्यों ट्रेंड कर रहा है ये सनसनीखेज मामला? 💥 Feature Still</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cinematicbites.com/stories/harry-potter-and-the-goblet-of-fire/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w1280/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg</image:loc>
+      <image:title>Harry Potter And ट्रेलर के फ्रेम 44 में वो खौफनाक संकेत, जिसे 99% लोग देखने से चूक गए! 🔍 Feature Still</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cinematicbites.com/stories/fairy-tail-100-years-quest/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://image.tmdb.org/t/p/w1280/wj5i6YgZj7LltRE3yE6VTgfdbK0.jpg</image:loc>
+      <image:title>FAIRY TAIL 100 YEARS QUEST Ending Decoded: The Chilling Clue 99% Of View Feature Still</image:title>
     </image:image>
   </url>
   <url>
@@ -11450,7 +11530,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/ramayana-part-1/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/ramayana-part-1/" />
@@ -11461,7 +11541,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/war-2/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/war-2/" />
@@ -11472,7 +11552,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/sikandar/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/sikandar/" />
@@ -11483,7 +11563,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/jailer-2/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/jailer-2/" />
@@ -11494,7 +11574,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/panchayat-season-3/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/panchayat-season-3/" />
@@ -11505,7 +11585,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/mirzapur-season-3/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/mirzapur-season-3/" />
@@ -11516,7 +11596,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/stree-2/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/stree-2/" />
@@ -11527,7 +11607,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/kalki-2898-ad/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/kalki-2898-ad/" />
@@ -11538,7 +11618,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/sector-36/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/sector-36/" />
@@ -11549,7 +11629,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/do-patti/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/do-patti/" />
@@ -11560,7 +11640,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/devara-part-1/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/devara-part-1/" />
@@ -11571,7 +11651,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/pushpa-2-the-rule/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/pushpa-2-the-rule/" />
@@ -11582,7 +11662,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/squid-game-season-2/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/squid-game-season-2/" />
@@ -11593,7 +11673,7 @@
   </url>
   <url>
     <loc>https://cinematicbites.com/hi/stories/singham-again/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cinematicbites.com/stories/singham-again/" />

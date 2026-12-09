@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-08T23:23:57.651765+00:00",
-  "total_stories": 561,
+  "generated_at": "2026-12-09T12:27:06.011664+00:00",
+  "total_stories": 565,
   "stories": [
+    {
+      "id": 1288438,
+      "slug": "godzilla-x-kong-supernova",
+      "title": "Godzilla x Kong: \u0917\u0942\u0917\u0932 \u092a\u0930 \u0905\u091a\u093e\u0928\u0915 \u0938\u0930\u094d\u091a \u092e\u0947\u0902 \u0906\u092f\u093e 500% \u0915\u093e \u0909\u091b\u093e\u0932! \u091c\u093e\u0928\u093f\u090f \u0907\u0938\u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u0940 \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \ud83c\udf7f",
+      "url": "https://cinematicbites.com/stories/godzilla-x-kong-supernova/",
+      "category": "trending",
+      "release_date": "2027-03-25",
+      "rating": 0.0
+    },
+    {
+      "id": 81869,
+      "slug": "katrina-kaif",
+      "title": "Katrina Kaif \u092a\u0930 \u092c\u0921\u093c\u093e \u0916\u0941\u0932\u093e\u0938\u093e: \u0938\u094b\u0936\u0932 \u092e\u0940\u0921\u093f\u092f\u093e \u092a\u0930 \u0915\u094d\u092f\u094b\u0902 \u091f\u094d\u0930\u0947\u0902\u0921 \u0915\u0930 \u0930\u0939\u093e \u0939\u0948 \u092f\u0947 \u0938\u0928\u0938\u0928\u0940\u0916\u0947\u091c \u092e\u093e\u092e\u0932\u093e? \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/katrina-kaif/",
+      "category": "trending",
+      "release_date": "2026-12-09",
+      "rating": 8.6
+    },
+    {
+      "id": 674,
+      "slug": "harry-potter-and-the-goblet-of-fire",
+      "title": "Harry Potter And \u091f\u094d\u0930\u0947\u0932\u0930 \u0915\u0947 \u092b\u094d\u0930\u0947\u092e 44 \u092e\u0947\u0902 \u0935\u094b \u0916\u094c\u092b\u0928\u093e\u0915 \u0938\u0902\u0915\u0947\u0924, \u091c\u093f\u0938\u0947 99% \u0932\u094b\u0917 \u0926\u0947\u0916\u0928\u0947 \u0938\u0947 \u091a\u0942\u0915 \u0917\u090f! \ud83d\udd0d",
+      "url": "https://cinematicbites.com/stories/harry-potter-and-the-goblet-of-fire/",
+      "category": "trending",
+      "release_date": "2005-11-16",
+      "rating": 7.8
+    },
+    {
+      "id": 248947,
+      "slug": "fairy-tail-100-years-quest",
+      "title": "FAIRY TAIL 100 YEARS QUEST Ending Decoded: The Chilling Clue 99% Of View",
+      "url": "https://cinematicbites.com/stories/fairy-tail-100-years-quest/",
+      "category": "netflix_hits",
+      "release_date": "2024-07-07",
+      "rating": 8.1
+    },
     {
       "id": 1647396,
       "slug": "castration-movie-documentary-anthology-i-you-had-to-be-there",
