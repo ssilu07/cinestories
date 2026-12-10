@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-09T12:27:06.011664+00:00",
-  "total_stories": 565,
+  "generated_at": "2026-12-10T06:11:17.037347+00:00",
+  "total_stories": 569,
   "stories": [
+    {
+      "id": 9240,
+      "slug": "love-war",
+      "title": "Love & War \u091f\u094d\u0930\u0947\u0932\u0930 \u0921\u093f\u0915\u094b\u0921\u0947\u0921: \u0935\u094b 3 \u091b\u093f\u092a\u0947 \u0939\u0941\u090f \u0938\u0902\u0915\u0947\u0924 \u091c\u094b \u0938\u0940\u0927\u0947 \u0938\u0940\u0915\u094d\u0935\u0932 \u0915\u0940 \u0924\u0930\u092b \u0907\u0936\u093e\u0930\u093e \u0915\u0930 \u0930\u0939\u0947 \u0939\u0948\u0902 \ud83c\udfac",
+      "url": "https://cinematicbites.com/stories/love-war/",
+      "category": "trending",
+      "release_date": "1992-09-21",
+      "rating": 6.4
+    },
+    {
+      "id": 219246,
+      "slug": "when-life-gives-you-tangerines",
+      "title": "When Life Gives You Tangerines: Ending Explained & Secret Clues \u26a1",
+      "url": "https://cinematicbites.com/stories/when-life-gives-you-tangerines/",
+      "category": "netflix_hits",
+      "release_date": "2025-03-07",
+      "rating": 8.8
+    },
+    {
+      "id": 336108,
+      "slug": "grifters",
+      "title": "Grifters Ending Explained: The Final Scam & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/grifters/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-09",
+      "rating": 2.0
+    },
+    {
+      "id": 1401586,
+      "slug": "sonic-the-hedgehog-4",
+      "title": "Did They Actually Survive? Sonic the Hedgehog 4 Mind-Bending Theory Deco",
+      "url": "https://cinematicbites.com/stories/sonic-the-hedgehog-4/",
+      "category": "trending",
+      "release_date": "2027-03-11",
+      "rating": 0.0
+    },
     {
       "id": 1288438,
       "slug": "godzilla-x-kong-supernova",

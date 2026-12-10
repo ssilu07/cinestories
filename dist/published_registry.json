@@ -3394,5 +3394,29 @@
     "published_at": "2026-12-09T12:26:45Z",
     "modified_at": "2026-12-09T12:26:45Z",
     "category": "netflix_hits"
+  },
+  "love-war": {
+    "title": "Love & War",
+    "published_at": "2026-12-10T06:09:22Z",
+    "modified_at": "2026-12-10T06:09:22Z",
+    "category": "trending"
+  },
+  "when-life-gives-you-tangerines": {
+    "title": "When Life Gives You Tangerines",
+    "published_at": "2026-12-10T06:09:22Z",
+    "modified_at": "2026-12-10T06:09:22Z",
+    "category": "netflix_hits"
+  },
+  "grifters": {
+    "title": "Grifters",
+    "published_at": "2026-12-10T06:09:22Z",
+    "modified_at": "2026-12-10T06:09:22Z",
+    "category": "streaming_charts"
+  },
+  "sonic-the-hedgehog-4": {
+    "title": "Sonic the Hedgehog 4",
+    "published_at": "2026-12-10T06:09:22Z",
+    "modified_at": "2026-12-10T06:09:22Z",
+    "category": "trending"
   }
 }
