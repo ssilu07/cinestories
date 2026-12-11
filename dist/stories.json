@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-10T06:11:17.037347+00:00",
-  "total_stories": 569,
+  "generated_at": "2026-12-11T05:38:22.894160+00:00",
+  "total_stories": 573,
   "stories": [
+    {
+      "id": 1293,
+      "slug": "the-clinic-for-married-couples-love-and-war",
+      "title": "Love And War \u0915\u093e \u0928\u092f\u093e \u091f\u0940\u091c\u093c\u0930 \u0926\u0947\u0916\u0915\u0930 \u092b\u0948\u0902\u0938 \u0915\u0947 \u0930\u094b\u0902\u0917\u091f\u0947 \u0916\u0921\u093c\u0947 \u0939\u0941\u090f: \u0915\u094d\u092f\u093e \u0916\u0941\u0932 \u0917\u092f\u093e \u0915\u0939\u093e\u0928\u0940 \u0915\u093e \u0938\u092c\u0938\u0947 \u092c\u0921\u093c\u093e \u0930\u093e\u091c\u093c? \u26a1",
+      "url": "https://cinematicbites.com/stories/the-clinic-for-married-couples-love-and-war/",
+      "category": "trending",
+      "release_date": "1999-10-22",
+      "rating": 0.0
+    },
+    {
+      "id": 306165,
+      "slug": "mela",
+      "title": "Mela Ending Explained: The Broken Figurine & Climax Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/mela/",
+      "category": "trending",
+      "release_date": "1948-04-09",
+      "rating": 8.0
+    },
+    {
+      "id": 273051,
+      "slug": "babanba-banban-vampire",
+      "title": "Baban Baban Vampire Ending Explained: Climax Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/babanba-banban-vampire/",
+      "category": "netflix_hits",
+      "release_date": "2025-01-11",
+      "rating": 7.3
+    },
+    {
+      "id": 270596,
+      "slug": "the-murder-of-jonben\u00e9t-ramsey",
+      "title": "JonBen\u00e9t Ramsey Ending Explained: The Final Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-murder-of-jonben\u00e9t-ramsey/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-10",
+      "rating": 8.7
+    },
     {
       "id": 9240,
       "slug": "love-war",
