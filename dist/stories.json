@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-11T05:38:22.894160+00:00",
-  "total_stories": 573,
+  "generated_at": "2026-12-12T05:30:41.751544+00:00",
+  "total_stories": 577,
   "stories": [
+    {
+      "id": 1619638,
+      "slug": "idupu-kayitham",
+      "title": "Idupu Kayitham \u0928\u0947 \u0938\u093f\u0928\u0947\u092e\u093e\u0918\u0930\u094b\u0902 \u092e\u0947\u0902 \u092e\u091a\u093e\u092f\u093e \u0924\u0939\u0932\u0915\u093e: 3 \u0935\u091c\u0939\u0947\u0902 \u091c\u093f\u0928\u0915\u0940 \u0935\u091c\u0939 \u0938\u0947 \u0926\u0930\u094d\u0936\u0915 \u092c\u093e\u0930-\u092c\u093e\u0930 \u0926\u0947\u0916 \u0930\u0939\u0947 \u0939\u0948\u0902 \ud83e\udd2f",
+      "url": "https://cinematicbites.com/stories/idupu-kayitham/",
+      "category": "trending",
+      "release_date": "2026-12-10",
+      "rating": 4.0
+    },
+    {
+      "id": 413543,
+      "slug": "dear-zindagi",
+      "title": "Dear Zindagi Ending Explained: Jug's Real Secret Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/dear-zindagi/",
+      "category": "trending",
+      "release_date": "2016-11-23",
+      "rating": 7.0
+    },
+    {
+      "id": 505710,
+      "slug": "zendaya",
+      "title": "Zendaya's McQueen Mystery: Hidden Runway Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/zendaya/",
+      "category": "trending",
+      "release_date": "2026-12-12",
+      "rating": 8.6
+    },
+    {
+      "id": 75230,
+      "slug": "vighnaharta-ganesh",
+      "title": "Vighnaharta Ganesh Ending Explained: Prathamesh Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/vighnaharta-ganesh/",
+      "category": "trending",
+      "release_date": "2017-08-22",
+      "rating": 9.5
+    },
     {
       "id": 1293,
       "slug": "the-clinic-for-married-couples-love-and-war",

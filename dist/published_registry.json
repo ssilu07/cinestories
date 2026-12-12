@@ -3442,5 +3442,29 @@
     "published_at": "2026-12-11T05:31:15Z",
     "modified_at": "2026-12-11T05:31:15Z",
     "category": "streaming_charts"
+  },
+  "idupu-kayitham": {
+    "title": "Idupu Kayitham",
+    "published_at": "2026-12-12T05:26:11Z",
+    "modified_at": "2026-12-12T05:26:11Z",
+    "category": "trending"
+  },
+  "dear-zindagi": {
+    "title": "Dear Zindagi",
+    "published_at": "2026-12-12T05:26:11Z",
+    "modified_at": "2026-12-12T05:26:11Z",
+    "category": "trending"
+  },
+  "zendaya": {
+    "title": "Zendaya",
+    "published_at": "2026-12-12T05:26:11Z",
+    "modified_at": "2026-12-12T05:26:11Z",
+    "category": "trending"
+  },
+  "vighnaharta-ganesh": {
+    "title": "Vighnaharta Ganesh",
+    "published_at": "2026-12-12T05:26:11Z",
+    "modified_at": "2026-12-12T05:26:11Z",
+    "category": "trending"
   }
 }
