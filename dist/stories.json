@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-12T05:30:41.751544+00:00",
-  "total_stories": 577,
+  "generated_at": "2026-12-13T04:08:05.132337+00:00",
+  "total_stories": 581,
   "stories": [
+    {
+      "id": 239287,
+      "slug": "terminator-zero",
+      "title": "Terminator Zero Ending Explained: The Kokoro Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/terminator-zero/",
+      "category": "netflix_hits",
+      "release_date": "2024-08-29",
+      "rating": 7.1
+    },
+    {
+      "id": 256726,
+      "slug": "tantara",
+      "title": "Tantara Ending Explained: The Climax Twist & Secrets Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/tantara/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-11",
+      "rating": 7.2
+    },
+    {
+      "id": 1515392,
+      "slug": "bad-day",
+      "title": "Bad Day Ending Explained: Climax Clues & The Final Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/bad-day/",
+      "category": "trending",
+      "release_date": "2026-12-11",
+      "rating": 6.5
+    },
+    {
+      "id": 1137888,
+      "slug": "the-man-with-the-bag",
+      "title": "The Man with the Bag Ending Explained: Heist Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-man-with-the-bag/",
+      "category": "ott_blockbusters",
+      "release_date": "2026-12-02",
+      "rating": 6.5
+    },
     {
       "id": 1619638,
       "slug": "idupu-kayitham",

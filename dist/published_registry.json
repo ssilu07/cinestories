@@ -3466,5 +3466,29 @@
     "published_at": "2026-12-12T05:26:11Z",
     "modified_at": "2026-12-12T05:26:11Z",
     "category": "trending"
+  },
+  "terminator-zero": {
+    "title": "Terminator Zero",
+    "published_at": "2026-12-13T04:02:46Z",
+    "modified_at": "2026-12-13T04:02:46Z",
+    "category": "netflix_hits"
+  },
+  "tantara": {
+    "title": "Tantara",
+    "published_at": "2026-12-13T04:02:46Z",
+    "modified_at": "2026-12-13T04:02:46Z",
+    "category": "streaming_charts"
+  },
+  "bad-day": {
+    "title": "Bad Day",
+    "published_at": "2026-12-13T04:02:46Z",
+    "modified_at": "2026-12-13T04:02:46Z",
+    "category": "trending"
+  },
+  "the-man-with-the-bag": {
+    "title": "The Man with the Bag",
+    "published_at": "2026-12-13T04:02:46Z",
+    "modified_at": "2026-12-13T04:02:46Z",
+    "category": "ott_blockbusters"
   }
 }
