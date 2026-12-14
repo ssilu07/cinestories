@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-13T04:08:05.132337+00:00",
-  "total_stories": 581,
+  "generated_at": "2026-12-14T03:31:12.147337+00:00",
+  "total_stories": 585,
   "stories": [
+    {
+      "id": 10757,
+      "slug": "kabhi-khushi-kabhie-gham",
+      "title": "K3G Climax Decoded: The Hidden Clues 99% Missed \u26a1",
+      "url": "https://cinematicbites.com/stories/kabhi-khushi-kabhie-gham/",
+      "category": "trending",
+      "release_date": "2001-12-14",
+      "rating": 7.7
+    },
+    {
+      "id": 1108120,
+      "slug": "alia-bhatt",
+      "title": "Alia Bhatt \u0915\u094b \u0932\u0947\u0915\u0930 \u0905\u091a\u093e\u0928\u0915 \u0915\u094d\u092f\u094b\u0902 \u092e\u091a\u093e \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u092a\u0930 \u092c\u0935\u093e\u0932? \u0935\u094b 3 \u0905\u0928\u0938\u0941\u0928\u0947 \u0916\u0941\u0932\u093e\u0938\u0947 \u091c\u094b \u0906\u092a\u0915\u094b \u0939\u093f\u0932\u093e \u0926\u0947\u0902\u0917\u0947 \ud83d\udea8",
+      "url": "https://cinematicbites.com/stories/alia-bhatt/",
+      "category": "trending",
+      "release_date": "2026-12-14",
+      "rating": 8.6
+    },
+    {
+      "id": 253811,
+      "slug": "tougen-anki",
+      "title": "Tougen Anki Ending Explained: The Climax Twist & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/tougen-anki/",
+      "category": "netflix_hits",
+      "release_date": "2025-07-11",
+      "rating": 7.6
+    },
+    {
+      "id": 250670,
+      "slug": "maxton-hall-the-world-between-us",
+      "title": "Maxton Hall Ending Explained: The Climax Twist & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/maxton-hall-the-world-between-us/",
+      "category": "streaming_charts",
+      "release_date": "2024-05-09",
+      "rating": 8.3
+    },
     {
       "id": 239287,
       "slug": "terminator-zero",

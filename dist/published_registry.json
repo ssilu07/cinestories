@@ -3490,5 +3490,29 @@
     "published_at": "2026-12-13T04:02:46Z",
     "modified_at": "2026-12-13T04:02:46Z",
     "category": "ott_blockbusters"
+  },
+  "kabhi-khushi-kabhie-gham": {
+    "title": "Kabhi Khushi Kabhie Gham",
+    "published_at": "2026-12-14T03:29:16Z",
+    "modified_at": "2026-12-14T03:29:16Z",
+    "category": "trending"
+  },
+  "alia-bhatt": {
+    "title": "Alia Bhatt",
+    "published_at": "2026-12-14T03:29:16Z",
+    "modified_at": "2026-12-14T03:29:16Z",
+    "category": "trending"
+  },
+  "tougen-anki": {
+    "title": "Tougen Anki",
+    "published_at": "2026-12-14T03:29:16Z",
+    "modified_at": "2026-12-14T03:29:16Z",
+    "category": "netflix_hits"
+  },
+  "maxton-hall-the-world-between-us": {
+    "title": "Maxton Hall \u2013 The World Between Us",
+    "published_at": "2026-12-14T03:29:16Z",
+    "modified_at": "2026-12-14T03:29:16Z",
+    "category": "streaming_charts"
   }
 }
