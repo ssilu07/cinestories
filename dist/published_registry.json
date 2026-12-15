@@ -3514,5 +3514,29 @@
     "published_at": "2026-12-14T03:29:16Z",
     "modified_at": "2026-12-14T03:29:16Z",
     "category": "streaming_charts"
+  },
+  "i-exist-in-an-orange-void-and-i-used-to-be-afraid-of-eggs": {
+    "title": "i exist in an orange void and i used to be afraid of eggs",
+    "published_at": "2026-12-15T09:44:02Z",
+    "modified_at": "2026-12-15T09:44:02Z",
+    "category": "trending"
+  },
+  "modern-masters-ss-rajamouli": {
+    "title": "Modern Masters: SS Rajamouli",
+    "published_at": "2026-12-15T09:44:02Z",
+    "modified_at": "2026-12-15T09:44:02Z",
+    "category": "trending"
+  },
+  "pursuit-of-jade": {
+    "title": "Pursuit of Jade",
+    "published_at": "2026-12-15T09:44:02Z",
+    "modified_at": "2026-12-15T09:44:02Z",
+    "category": "netflix_hits"
+  },
+  "yunchus-vengeance": {
+    "title": "Yunchu's Vengeance",
+    "published_at": "2026-12-15T09:44:02Z",
+    "modified_at": "2026-12-15T09:44:02Z",
+    "category": "streaming_charts"
   }
 }
