@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-16T05:53:52.420790+00:00",
-  "total_stories": 593,
+  "generated_at": "2026-12-16T20:57:13.055193+00:00",
+  "total_stories": 597,
   "stories": [
+    {
+      "id": 35747,
+      "slug": "saif-ali-khan",
+      "title": "Saif Ali Khan \u0915\u094b \u0932\u0947\u0915\u0930 \u0905\u091a\u093e\u0928\u0915 \u0915\u094d\u092f\u094b\u0902 \u092e\u091a\u093e \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u092a\u0930 \u092c\u0935\u093e\u0932? \u0935\u094b 3 \u0905\u0928\u0938\u0941\u0928\u0947 \u0916\u0941\u0932\u093e\u0938\u0947 \u091c\u094b \u0906\u092a\u0915\u094b \u0939\u093f\u0932\u093e \u0926\u0947\u0902\u0917\u0947 \ud83d\udea8",
+      "url": "https://cinematicbites.com/stories/saif-ali-khan/",
+      "category": "trending",
+      "release_date": "2026-12-16",
+      "rating": 8.6
+    },
+    {
+      "id": 338215,
+      "slug": "the-riot",
+      "title": "The Riot Ending Decoded: The Chilling Clue 99% Of Viewers Missed \ud83e\udd2f",
+      "url": "https://cinematicbites.com/stories/the-riot/",
+      "category": "netflix_hits",
+      "release_date": "2026-12-09",
+      "rating": 7.5
+    },
+    {
+      "id": 337372,
+      "slug": "eshref-tek",
+      "title": "Eshref Tek Ending Explained: The $1M Car Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/eshref-tek/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-15",
+      "rating": 9.2
+    },
+    {
+      "id": 1381273,
+      "slug": "paper-tiger",
+      "title": "Paper Tiger Ending Explained: The Final Betrayal Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/paper-tiger/",
+      "category": "trending",
+      "release_date": "2026-11-13",
+      "rating": 7.0
+    },
     {
       "id": 95791,
       "slug": "were-here",
