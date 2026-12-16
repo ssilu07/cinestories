@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-15T09:54:55.146161+00:00",
-  "total_stories": 589,
+  "generated_at": "2026-12-16T05:53:52.420790+00:00",
+  "total_stories": 593,
   "stories": [
+    {
+      "id": 95791,
+      "slug": "were-here",
+      "title": "We Were Here: \u0917\u0942\u0917\u0932 \u092a\u0930 \u0905\u091a\u093e\u0928\u0915 \u0938\u0930\u094d\u091a \u092e\u0947\u0902 \u0906\u092f\u093e 500% \u0915\u093e \u0909\u091b\u093e\u0932! \u091c\u093e\u0928\u093f\u090f \u0907\u0938\u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u0940 \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \ud83c\udf7f",
+      "url": "https://cinematicbites.com/stories/were-here/",
+      "category": "trending",
+      "release_date": "2020-04-23",
+      "rating": 5.5
+    },
+    {
+      "id": 71756,
+      "slug": "chhoti-si-baat",
+      "title": "Chhoti Si Baat Ending Explained: Did Prabha Know All Along?",
+      "url": "https://cinematicbites.com/stories/chhoti-si-baat/",
+      "category": "trending",
+      "release_date": "1976-01-09",
+      "rating": 7.6
+    },
+    {
+      "id": 246246,
+      "slug": "beauty-in-black",
+      "title": "Beauty in Black Season 2 Secrets: Why The Showrunners Kept This Hidden \ud83d\udd25",
+      "url": "https://cinematicbites.com/stories/beauty-in-black/",
+      "category": "netflix_hits",
+      "release_date": "2024-10-24",
+      "rating": 8.4
+    },
+    {
+      "id": 337372,
+      "slug": "esref-tek",
+      "title": "Esref Tek Ending Explained: The Underworld Betrayal Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/esref-tek/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-15",
+      "rating": 9.0
+    },
     {
       "id": 1476126,
       "slug": "i-exist-in-an-orange-void-and-i-used-to-be-afraid-of-eggs",
