@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-17T07:05:30.641259+00:00",
-  "total_stories": 600,
+  "generated_at": "2026-12-17T23:32:08.499401+00:00",
+  "total_stories": 604,
   "stories": [
+    {
+      "id": 87773,
+      "slug": "aishwarya-rai-bachchan",
+      "title": "Aishwarya Rai Twist: Viral Clues & True Meaning Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/aishwarya-rai-bachchan/",
+      "category": "trending",
+      "release_date": "2026-12-17",
+      "rating": 8.6
+    },
+    {
+      "id": 14544,
+      "slug": "koffee-with-karan",
+      "title": "Koffee With Karan \u092a\u0930 \u092c\u0921\u093c\u093e \u0916\u0941\u0932\u093e\u0938\u093e: \u0938\u094b\u0936\u0932 \u092e\u0940\u0921\u093f\u092f\u093e \u092a\u0930 \u0915\u094d\u092f\u094b\u0902 \u091f\u094d\u0930\u0947\u0902\u0921 \u0915\u0930 \u0930\u0939\u093e \u0939\u0948 \u092f\u0947 \u0938\u0928\u0938\u0928\u0940\u0916\u0947\u091c \u092e\u093e\u092e\u0932\u093e? \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/koffee-with-karan/",
+      "category": "trending",
+      "release_date": "2004-11-19",
+      "rating": 6.0
+    },
+    {
+      "id": 289729,
+      "slug": "unaccustomed-earth",
+      "title": "Unaccustomed Earth Ending Explained: Secret Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/unaccustomed-earth/",
+      "category": "trending",
+      "release_date": "2026-12-17",
+      "rating": 8.0
+    },
+    {
+      "id": 1576389,
+      "slug": "gondhal",
+      "title": "Gondhal Ending Explained: Suman's Fate & Final Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/gondhal/",
+      "category": "trending",
+      "release_date": "2025-11-14",
+      "rating": 6.3
+    },
     {
       "id": 95791,
       "slug": "were-here",
