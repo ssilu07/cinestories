@@ -3541,8 +3541,8 @@
   },
   "were-here": {
     "title": "We're Here",
-    "published_at": "2026-12-16T05:41:48Z",
-    "modified_at": "2026-12-16T05:41:48Z",
+    "published_at": "2026-12-17T06:57:01Z",
+    "modified_at": "2026-12-17T06:57:01Z",
     "category": "trending"
   },
   "chhoti-si-baat": {
@@ -3585,6 +3585,24 @@
     "title": "Paper Tiger",
     "published_at": "2026-12-16T20:53:25Z",
     "modified_at": "2026-12-16T20:53:25Z",
+    "category": "trending"
+  },
+  "monsters-the-lyle-and-erik-menendez-story": {
+    "title": "Monsters: The Lyle and Erik Menendez Story",
+    "published_at": "2026-12-17T06:57:01Z",
+    "modified_at": "2026-12-17T06:57:01Z",
+    "category": "netflix_hits"
+  },
+  "liao-zhai": {
+    "title": "Liao Zhai",
+    "published_at": "2026-12-17T06:57:01Z",
+    "modified_at": "2026-12-17T06:57:01Z",
+    "category": "streaming_charts"
+  },
+  "avengers-doomsday-world-premiere": {
+    "title": "Avengers: Doomsday World Premiere",
+    "published_at": "2026-12-17T06:57:01Z",
+    "modified_at": "2026-12-17T06:57:01Z",
     "category": "trending"
   }
 }

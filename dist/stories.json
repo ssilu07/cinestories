@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-16T20:57:13.055193+00:00",
-  "total_stories": 597,
+  "generated_at": "2026-12-17T07:05:30.641259+00:00",
+  "total_stories": 600,
   "stories": [
+    {
+      "id": 95791,
+      "slug": "were-here",
+      "title": "We Were Here: \u0917\u0942\u0917\u0932 \u092a\u0930 \u0905\u091a\u093e\u0928\u0915 \u0938\u0930\u094d\u091a \u092e\u0947\u0902 \u0906\u092f\u093e 500% \u0915\u093e \u0909\u091b\u093e\u0932! \u091c\u093e\u0928\u093f\u090f \u0907\u0938\u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u0940 \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \ud83c\udf7f",
+      "url": "https://cinematicbites.com/stories/were-here/",
+      "category": "trending",
+      "release_date": "2020-04-23",
+      "rating": 5.5
+    },
+    {
+      "id": 225634,
+      "slug": "monsters-the-lyle-and-erik-menendez-story",
+      "title": "The Horrific True Story Behind Monsters: What They Kept Secret \ud83e\ude78",
+      "url": "https://cinematicbites.com/stories/monsters-the-lyle-and-erik-menendez-story/",
+      "category": "netflix_hits",
+      "release_date": "2024-09-19",
+      "rating": 7.6
+    },
+    {
+      "id": 284200,
+      "slug": "liao-zhai",
+      "title": "Liao Zhai Ending Explained: The Head Swap Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/liao-zhai/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-16",
+      "rating": 9.3
+    },
+    {
+      "id": 1870711,
+      "slug": "avengers-doomsday-world-premiere",
+      "title": "What Really Happened at the Climax of Avengers? The Truth Decoded \ud83d\udd0d",
+      "url": "https://cinematicbites.com/stories/avengers-doomsday-world-premiere/",
+      "category": "trending",
+      "release_date": "2026-12-14",
+      "rating": 6.4
+    },
     {
       "id": 35747,
       "slug": "saif-ali-khan",
@@ -40,15 +76,6 @@
       "category": "trending",
       "release_date": "2026-11-13",
       "rating": 7.0
-    },
-    {
-      "id": 95791,
-      "slug": "were-here",
-      "title": "We Were Here: \u0917\u0942\u0917\u0932 \u092a\u0930 \u0905\u091a\u093e\u0928\u0915 \u0938\u0930\u094d\u091a \u092e\u0947\u0902 \u0906\u092f\u093e 500% \u0915\u093e \u0909\u091b\u093e\u0932! \u091c\u093e\u0928\u093f\u090f \u0907\u0938\u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u0940 \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \ud83c\udf7f",
-      "url": "https://cinematicbites.com/stories/were-here/",
-      "category": "trending",
-      "release_date": "2020-04-23",
-      "rating": 5.5
     },
     {
       "id": 71756,
