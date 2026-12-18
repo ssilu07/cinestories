@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-18T06:29:33.500788+00:00",
-  "total_stories": 608,
+  "generated_at": "2026-12-18T23:30:17.255612+00:00",
+  "total_stories": 612,
   "stories": [
+    {
+      "id": 284530,
+      "slug": "love-fifty-first-bite",
+      "title": "Love @ Fifty First Bite Ending: Climax Twist & Secrets Decoded",
+      "url": "https://cinematicbites.com/stories/love-fifty-first-bite/",
+      "category": "trending",
+      "release_date": "2026-11-20",
+      "rating": 0.0
+    },
+    {
+      "id": 216074,
+      "slug": "25-dimensional-seduction",
+      "title": "2.5 Dimensional Seduction Ending Explained: Real Love Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/25-dimensional-seduction/",
+      "category": "netflix_hits",
+      "release_date": "2024-07-05",
+      "rating": 8.0
+    },
+    {
+      "id": 257161,
+      "slug": "amazing-night",
+      "title": "Amazing Night Season 2 Secrets: Why The Showrunners Kept This Hidden \ud83d\udd25",
+      "url": "https://cinematicbites.com/stories/amazing-night/",
+      "category": "streaming_charts",
+      "release_date": "2024-06-28",
+      "rating": 6.1
+    },
+    {
+      "id": 940009,
+      "slug": "ray-gunn",
+      "title": "Ray Gunn Ending Explained: Venus Nova Twist & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/ray-gunn/",
+      "category": "trending",
+      "release_date": "2026-12-02",
+      "rating": 7.8
+    },
     {
       "id": 2118,
       "slug": "jumanji",
