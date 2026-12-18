@@ -3628,5 +3628,29 @@
     "published_at": "2026-12-17T23:25:20Z",
     "modified_at": "2026-12-17T23:25:20Z",
     "category": "trending"
+  },
+  "jumanji": {
+    "title": "Jumanji",
+    "published_at": "2026-12-18T06:20:44Z",
+    "modified_at": "2026-12-18T06:20:44Z",
+    "category": "trending"
+  },
+  "we-are-the-best-ten-years": {
+    "title": "We Are the Best Ten Years",
+    "published_at": "2026-12-18T06:20:44Z",
+    "modified_at": "2026-12-18T06:20:44Z",
+    "category": "trending"
+  },
+  "the-cage": {
+    "title": "The Cage",
+    "published_at": "2026-12-18T06:20:44Z",
+    "modified_at": "2026-12-18T06:20:44Z",
+    "category": "netflix_hits"
+  },
+  "hide-and-see": {
+    "title": "Hide and See!",
+    "published_at": "2026-12-18T06:20:44Z",
+    "modified_at": "2026-12-18T06:20:44Z",
+    "category": "streaming_charts"
   }
 }

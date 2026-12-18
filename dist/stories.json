@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-17T23:32:08.499401+00:00",
-  "total_stories": 604,
+  "generated_at": "2026-12-18T06:29:33.500788+00:00",
+  "total_stories": 608,
   "stories": [
+    {
+      "id": 2118,
+      "slug": "jumanji",
+      "title": "Jumanji Animated Ending: How Alan Really Escaped Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/jumanji/",
+      "category": "trending",
+      "release_date": "1996-09-08",
+      "rating": 7.0
+    },
+    {
+      "id": 156489,
+      "slug": "we-are-the-best-ten-years",
+      "title": "The 10 Best \u0938\u094d\u091f\u094d\u0930\u0940\u092e\u093f\u0902\u0917 \u0921\u0947\u091f \u0915\u0902\u092b\u0930\u094d\u092e: \u0915\u094d\u092f\u093e \u0905\u0928\u0915\u091f \u0915\u094d\u0932\u093e\u0907\u092e\u0947\u0915\u094d\u0938 \u092e\u0947\u0902 \u092c\u0926\u0932 \u091c\u093e\u090f\u0917\u0940 \u092a\u0942\u0930\u0940 \u0915\u0939\u093e\u0928\u0940? \u26a1",
+      "url": "https://cinematicbites.com/stories/we-are-the-best-ten-years/",
+      "category": "trending",
+      "release_date": "2016-02-11",
+      "rating": 0.0
+    },
+    {
+      "id": 230003,
+      "slug": "the-cage",
+      "title": "The Cage Ending Explained: The Final Knockout & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-cage/",
+      "category": "netflix_hits",
+      "release_date": "2024-11-08",
+      "rating": 6.6
+    },
+    {
+      "id": 320759,
+      "slug": "hide-and-see",
+      "title": "Hide and See Ending Explained: The Small-Town Killer Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/hide-and-see/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-17",
+      "rating": 6.0
+    },
     {
       "id": 87773,
       "slug": "aishwarya-rai-bachchan",
