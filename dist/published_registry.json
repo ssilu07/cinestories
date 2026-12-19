@@ -985,8 +985,8 @@
   },
   "jujutsu-kaisen": {
     "title": "JUJUTSU KAISEN",
-    "published_at": "2026-12-19T16:42:10Z",
-    "modified_at": "2026-12-19T16:42:10Z",
+    "published_at": "2026-12-19T22:51:28Z",
+    "modified_at": "2026-12-19T22:51:28Z",
     "category": "trending"
   },
   "moana": {
@@ -3655,8 +3655,8 @@
   },
   "love-fifty-first-bite": {
     "title": "Love @ Fifty First Bite",
-    "published_at": "2026-12-19T16:42:10Z",
-    "modified_at": "2026-12-19T16:42:10Z",
+    "published_at": "2026-12-19T22:51:28Z",
+    "modified_at": "2026-12-19T22:51:28Z",
     "category": "trending"
   },
   "25-dimensional-seduction": {
@@ -3706,5 +3706,17 @@
     "published_at": "2026-12-19T16:42:10Z",
     "modified_at": "2026-12-19T16:42:10Z",
     "category": "netflix_hits"
+  },
+  "monster-the-lizzie-borden-story": {
+    "title": "Monster: The Lizzie Borden Story",
+    "published_at": "2026-12-19T22:51:28Z",
+    "modified_at": "2026-12-19T22:51:28Z",
+    "category": "netflix_hits"
+  },
+  "ted-the-animated-series": {
+    "title": "ted: the animated series",
+    "published_at": "2026-12-19T22:51:28Z",
+    "modified_at": "2026-12-19T22:51:28Z",
+    "category": "streaming_charts"
   }
 }

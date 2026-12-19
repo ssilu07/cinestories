@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-19T16:51:04.743444+00:00",
-  "total_stories": 617,
+  "generated_at": "2026-12-19T22:55:51.517488+00:00",
+  "total_stories": 619,
   "stories": [
+    {
+      "id": 284530,
+      "slug": "love-fifty-first-bite",
+      "title": "Love Bite \u092c\u0949\u0915\u094d\u0938 \u0911\u092b\u093f\u0938 \u092a\u0930 \u092e\u0939\u093e-\u0927\u092e\u093e\u0915\u093e: 24 \u0918\u0902\u091f\u0947 \u092e\u0947\u0902 \u092c\u0928\u0947 \u0935\u094b \u0930\u093f\u0915\u0949\u0930\u094d\u0921 \u091c\u093f\u0938\u0928\u0947 \u0938\u092c\u0915\u094b \u091a\u094c\u0902\u0915\u093e \u0926\u093f\u092f\u093e! \ud83d\udd25",
+      "url": "https://cinematicbites.com/stories/love-fifty-first-bite/",
+      "category": "trending",
+      "release_date": "2026-11-20",
+      "rating": 0.0
+    },
+    {
+      "id": 95479,
+      "slug": "jujutsu-kaisen",
+      "title": "Jujutsu Kaisen Ending Explained: Sukuna's Vow & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/jujutsu-kaisen/",
+      "category": "trending",
+      "release_date": "2020-10-03",
+      "rating": 8.6
+    },
+    {
+      "id": 299939,
+      "slug": "monster-the-lizzie-borden-story",
+      "title": "Monster Lizzie Borden Ending: The Ax Murders Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/monster-the-lizzie-borden-story/",
+      "category": "netflix_hits",
+      "release_date": "2026-09-17",
+      "rating": 7.1
+    },
+    {
+      "id": 291074,
+      "slug": "ted-the-animated-series",
+      "title": "Ted: The Animated Series Ending Explained: Clues & Future Decoded",
+      "url": "https://cinematicbites.com/stories/ted-the-animated-series/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-17",
+      "rating": 8.0
+    },
     {
       "id": 2500,
       "slug": "deadline",
@@ -13,24 +49,6 @@
       "category": "trending",
       "release_date": "2000-10-02",
       "rating": 10.0
-    },
-    {
-      "id": 95479,
-      "slug": "jujutsu-kaisen",
-      "title": "Jujutsu Kaisen Ending Explained: Sukuna's Secret Vow Decoded \u26a1",
-      "url": "https://cinematicbites.com/stories/jujutsu-kaisen/",
-      "category": "trending",
-      "release_date": "2020-10-03",
-      "rating": 8.6
-    },
-    {
-      "id": 284530,
-      "slug": "love-fifty-first-bite",
-      "title": "Love @ Fifty First Bite Ending: The Climax Twist & 3 Clues Decoded \u26a1",
-      "url": "https://cinematicbites.com/stories/love-fifty-first-bite/",
-      "category": "trending",
-      "release_date": "2026-11-20",
-      "rating": 0.0
     },
     {
       "id": 270603,
