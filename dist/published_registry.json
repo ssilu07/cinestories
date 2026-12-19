@@ -3655,8 +3655,8 @@
   },
   "love-fifty-first-bite": {
     "title": "Love @ Fifty First Bite",
-    "published_at": "2026-12-18T23:26:18Z",
-    "modified_at": "2026-12-18T23:26:18Z",
+    "published_at": "2026-12-19T05:58:28Z",
+    "modified_at": "2026-12-19T05:58:28Z",
     "category": "trending"
   },
   "25-dimensional-seduction": {
@@ -3675,6 +3675,24 @@
     "title": "Ray Gunn",
     "published_at": "2026-12-18T23:26:18Z",
     "modified_at": "2026-12-18T23:26:18Z",
+    "category": "trending"
+  },
+  "the-first-frost": {
+    "title": "The First Frost",
+    "published_at": "2026-12-19T05:58:28Z",
+    "modified_at": "2026-12-19T05:58:28Z",
+    "category": "netflix_hits"
+  },
+  "frisco-king": {
+    "title": "Frisco King",
+    "published_at": "2026-12-19T05:58:28Z",
+    "modified_at": "2026-12-19T05:58:28Z",
+    "category": "streaming_charts"
+  },
+  "chor-nikal-ke-bhaga-2": {
+    "title": "Chor Nikal Ke Bhaga 2",
+    "published_at": "2026-12-19T05:58:28Z",
+    "modified_at": "2026-12-19T05:58:28Z",
     "category": "trending"
   }
 }
