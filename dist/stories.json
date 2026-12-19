@@ -2,17 +2,44 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-19T06:04:34.364387+00:00",
-  "total_stories": 615,
+  "generated_at": "2026-12-19T16:51:04.743444+00:00",
+  "total_stories": 617,
   "stories": [
+    {
+      "id": 2500,
+      "slug": "deadline",
+      "title": "Deadline: \u0917\u0942\u0917\u0932 \u092a\u0930 \u0905\u091a\u093e\u0928\u0915 \u0938\u0930\u094d\u091a \u092e\u0947\u0902 \u0906\u092f\u093e 500% \u0915\u093e \u0909\u091b\u093e\u0932! \u091c\u093e\u0928\u093f\u090f \u0907\u0938\u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u0940 \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \ud83c\udf7f",
+      "url": "https://cinematicbites.com/stories/deadline/",
+      "category": "trending",
+      "release_date": "2000-10-02",
+      "rating": 10.0
+    },
+    {
+      "id": 95479,
+      "slug": "jujutsu-kaisen",
+      "title": "Jujutsu Kaisen Ending Explained: Sukuna's Secret Vow Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/jujutsu-kaisen/",
+      "category": "trending",
+      "release_date": "2020-10-03",
+      "rating": 8.6
+    },
     {
       "id": 284530,
       "slug": "love-fifty-first-bite",
-      "title": "Love @ Fifty First Bite Ending Explained: Climax Clues Decoded \u26a1",
+      "title": "Love @ Fifty First Bite Ending: The Climax Twist & 3 Clues Decoded \u26a1",
       "url": "https://cinematicbites.com/stories/love-fifty-first-bite/",
       "category": "trending",
       "release_date": "2026-11-20",
       "rating": 0.0
+    },
+    {
+      "id": 270603,
+      "slug": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+      "title": "Exiled Heavy Knight Ending Explained: Hidden Meta Build Clues!",
+      "url": "https://cinematicbites.com/stories/the-exiled-heavy-knight-knows-how-to-game-the-system/",
+      "category": "netflix_hits",
+      "release_date": "2026-07-03",
+      "rating": 7.8
     },
     {
       "id": 250060,
@@ -3694,15 +3721,6 @@
       "category": "theories_easter_eggs",
       "release_date": "2026-06-03",
       "rating": 7.1
-    },
-    {
-      "id": 95479,
-      "slug": "jujutsu-kaisen",
-      "title": "JUJUTSU KAISEN: Why Anime's Dark Hit Rules Global Screens \u26a1\ud83d\udd25",
-      "url": "https://cinematicbites.com/stories/jujutsu-kaisen/",
-      "category": "series",
-      "release_date": "2020-10-03",
-      "rating": 8.6
     },
     {
       "id": 1108427,

@@ -985,9 +985,9 @@
   },
   "jujutsu-kaisen": {
     "title": "JUJUTSU KAISEN",
-    "published_at": "2026-10-18T05:31:49Z",
-    "modified_at": "2026-10-18T05:31:49Z",
-    "category": "series"
+    "published_at": "2026-12-19T16:42:10Z",
+    "modified_at": "2026-12-19T16:42:10Z",
+    "category": "trending"
   },
   "moana": {
     "title": "Moana",
@@ -3655,8 +3655,8 @@
   },
   "love-fifty-first-bite": {
     "title": "Love @ Fifty First Bite",
-    "published_at": "2026-12-19T05:58:28Z",
-    "modified_at": "2026-12-19T05:58:28Z",
+    "published_at": "2026-12-19T16:42:10Z",
+    "modified_at": "2026-12-19T16:42:10Z",
     "category": "trending"
   },
   "25-dimensional-seduction": {
@@ -3694,5 +3694,17 @@
     "published_at": "2026-12-19T05:58:28Z",
     "modified_at": "2026-12-19T05:58:28Z",
     "category": "trending"
+  },
+  "deadline": {
+    "title": "Deadline",
+    "published_at": "2026-12-19T16:42:10Z",
+    "modified_at": "2026-12-19T16:42:10Z",
+    "category": "trending"
+  },
+  "the-exiled-heavy-knight-knows-how-to-game-the-system": {
+    "title": "The Exiled Heavy Knight Knows How to Game the System",
+    "published_at": "2026-12-19T16:42:10Z",
+    "modified_at": "2026-12-19T16:42:10Z",
+    "category": "netflix_hits"
   }
 }
