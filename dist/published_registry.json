@@ -3718,5 +3718,29 @@
     "published_at": "2026-12-19T22:51:28Z",
     "modified_at": "2026-12-19T22:51:28Z",
     "category": "streaming_charts"
+  },
+  "monster-the-ed-gein-story": {
+    "title": "Monster: The Ed Gein Story",
+    "published_at": "2026-12-20T05:57:36Z",
+    "modified_at": "2026-12-20T05:57:36Z",
+    "category": "netflix_hits"
+  },
+  "family-matters": {
+    "title": "Family Matters",
+    "published_at": "2026-12-20T05:57:36Z",
+    "modified_at": "2026-12-20T05:57:36Z",
+    "category": "streaming_charts"
+  },
+  "crappy-birthday-to-you": {
+    "title": "Crappy Birthday to You",
+    "published_at": "2026-12-20T05:57:36Z",
+    "modified_at": "2026-12-20T05:57:36Z",
+    "category": "trending"
+  },
+  "give-me-some-sugah": {
+    "title": "Give Me Some Sugah",
+    "published_at": "2026-12-20T05:57:36Z",
+    "modified_at": "2026-12-20T05:57:36Z",
+    "category": "ott_blockbusters"
   }
 }

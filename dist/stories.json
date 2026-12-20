@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-19T22:55:51.517488+00:00",
-  "total_stories": 619,
+  "generated_at": "2026-12-20T06:00:25.400159+00:00",
+  "total_stories": 623,
   "stories": [
+    {
+      "id": 286801,
+      "slug": "monster-the-ed-gein-story",
+      "title": "What Really Happened In That Final Scene Of Monster: The Ed Gein Story? ",
+      "url": "https://cinematicbites.com/stories/monster-the-ed-gein-story/",
+      "category": "netflix_hits",
+      "release_date": "2025-10-03",
+      "rating": 7.3
+    },
+    {
+      "id": 236356,
+      "slug": "family-matters",
+      "title": "Family Matters Ending Explained: The Climax Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/family-matters/",
+      "category": "streaming_charts",
+      "release_date": "2024-11-29",
+      "rating": 8.0
+    },
+    {
+      "id": 1619544,
+      "slug": "crappy-birthday-to-you",
+      "title": "What Really Happened at the Climax of Crappy Birthday to You? The Truth ",
+      "url": "https://cinematicbites.com/stories/crappy-birthday-to-you/",
+      "category": "trending",
+      "release_date": "2026-12-18",
+      "rating": 6.2
+    },
+    {
+      "id": 1559982,
+      "slug": "give-me-some-sugah",
+      "title": "Give Me Some Sugah Season Finale Shock: What That Final Stinger Really M",
+      "url": "https://cinematicbites.com/stories/give-me-some-sugah/",
+      "category": "ott_blockbusters",
+      "release_date": "2026-12-16",
+      "rating": 7.8
+    },
     {
       "id": 284530,
       "slug": "love-fifty-first-bite",
