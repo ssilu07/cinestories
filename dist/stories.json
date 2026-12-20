@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-20T17:04:08.710498+00:00",
-  "total_stories": 627,
+  "generated_at": "2026-12-20T23:19:20.535333+00:00",
+  "total_stories": 631,
   "stories": [
+    {
+      "id": 988176,
+      "slug": "bz-live-gym-hidden-pleasure-typhoon-no20",
+      "title": "B'z Hidden Pleasure Decoded: Secrets Behind the Lost Tapes \u26a1",
+      "url": "https://cinematicbites.com/stories/bz-live-gym-hidden-pleasure-typhoon-no20/",
+      "category": "trending",
+      "release_date": "2008-12-10",
+      "rating": 0.0
+    },
+    {
+      "id": 72908,
+      "slug": "bigg-boss",
+      "title": "Bigg Boss Secrets: Shocking Finale Twists & Staged Rumors Exposed \u26a1",
+      "url": "https://cinematicbites.com/stories/bigg-boss/",
+      "category": "trending",
+      "release_date": "2017-06-25",
+      "rating": 3.5
+    },
+    {
+      "id": 2070216,
+      "slug": "rahul-mahajan",
+      "title": "Rahul Mahajan Bombshell: The Monica Bedi Truth Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/rahul-mahajan/",
+      "category": "trending",
+      "release_date": "2026-12-20",
+      "rating": 8.6
+    },
+    {
+      "id": 296206,
+      "slug": "agent-kim-reactivated",
+      "title": "Agent Kim Reactivated Ending: Twist & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/agent-kim-reactivated/",
+      "category": "netflix_hits",
+      "release_date": "2026-06-26",
+      "rating": 8.4
+    },
     {
       "id": 73085,
       "slug": "bigg-boss-telugu",

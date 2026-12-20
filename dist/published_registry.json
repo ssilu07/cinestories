@@ -3766,5 +3766,29 @@
     "published_at": "2026-12-20T16:59:41Z",
     "modified_at": "2026-12-20T16:59:41Z",
     "category": "streaming_charts"
+  },
+  "bz-live-gym-hidden-pleasure-typhoon-no20": {
+    "title": "B'z LIVE-GYM Hidden Pleasure ~Typhoon No.20~",
+    "published_at": "2026-12-20T23:10:52Z",
+    "modified_at": "2026-12-20T23:10:52Z",
+    "category": "trending"
+  },
+  "bigg-boss": {
+    "title": "Bigg Boss",
+    "published_at": "2026-12-20T23:10:52Z",
+    "modified_at": "2026-12-20T23:10:52Z",
+    "category": "trending"
+  },
+  "rahul-mahajan": {
+    "title": "Rahul Mahajan",
+    "published_at": "2026-12-20T23:10:52Z",
+    "modified_at": "2026-12-20T23:10:52Z",
+    "category": "trending"
+  },
+  "agent-kim-reactivated": {
+    "title": "Agent Kim Reactivated",
+    "published_at": "2026-12-20T23:10:52Z",
+    "modified_at": "2026-12-20T23:10:52Z",
+    "category": "netflix_hits"
   }
 }
