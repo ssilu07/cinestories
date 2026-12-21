@@ -3790,5 +3790,29 @@
     "published_at": "2026-12-20T23:10:52Z",
     "modified_at": "2026-12-20T23:10:52Z",
     "category": "netflix_hits"
+  },
+  "timoth\u00e9e-chalamet": {
+    "title": "Timoth\u00e9e Chalamet",
+    "published_at": "2026-12-21T06:59:21Z",
+    "modified_at": "2026-12-21T06:59:21Z",
+    "category": "trending"
+  },
+  "puniru-is-a-kawaii-slime": {
+    "title": "Puniru Is a Kawaii Slime",
+    "published_at": "2026-12-21T06:59:21Z",
+    "modified_at": "2026-12-21T06:59:21Z",
+    "category": "netflix_hits"
+  },
+  "sentencing": {
+    "title": "Sentencing",
+    "published_at": "2026-12-21T06:59:21Z",
+    "modified_at": "2026-12-21T06:59:21Z",
+    "category": "streaming_charts"
+  },
+  "proxies": {
+    "title": "Proxies",
+    "published_at": "2026-12-21T06:59:21Z",
+    "modified_at": "2026-12-21T06:59:21Z",
+    "category": "trending"
   }
 }
