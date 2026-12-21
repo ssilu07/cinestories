@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-21T07:01:45.609469+00:00",
-  "total_stories": 635,
+  "generated_at": "2026-12-21T20:58:06.142638+00:00",
+  "total_stories": 639,
   "stories": [
+    {
+      "id": 283220,
+      "slug": "quiztopia",
+      "title": "Quiztopia Ending Explained: The Deadly Show Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/quiztopia/",
+      "category": "netflix_hits",
+      "release_date": "2026-12-17",
+      "rating": 5.3
+    },
+    {
+      "id": 250307,
+      "slug": "the-pitt",
+      "title": "The 1 Insane Clue In The Pitt That Flips The Whole Plot Around \ud83d\udd75\ufe0f\u200d\u2642\ufe0f",
+      "url": "https://cinematicbites.com/stories/the-pitt/",
+      "category": "streaming_charts",
+      "release_date": "2025-01-09",
+      "rating": 8.7
+    },
+    {
+      "id": 1260649,
+      "slug": "jumanji-open-world",
+      "title": "Did They Actually Survive? Jumanji: Open World Mind-Bending Theory Decod",
+      "url": "https://cinematicbites.com/stories/jumanji-open-world/",
+      "category": "trending",
+      "release_date": "2026-12-23",
+      "rating": 8.5
+    },
+    {
+      "id": 936075,
+      "slug": "michael",
+      "title": "Why They Betrayed Everyone in Michael: The Secret Deal Decoded \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/michael/",
+      "category": "ott_blockbusters",
+      "release_date": "2026-04-22",
+      "rating": 8.5
+    },
     {
       "id": 1190668,
       "slug": "timoth\u00e9e-chalamet",

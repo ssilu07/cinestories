@@ -3814,5 +3814,29 @@
     "published_at": "2026-12-21T06:59:21Z",
     "modified_at": "2026-12-21T06:59:21Z",
     "category": "trending"
+  },
+  "quiztopia": {
+    "title": "Quiztopia",
+    "published_at": "2026-12-21T20:54:48Z",
+    "modified_at": "2026-12-21T20:54:48Z",
+    "category": "netflix_hits"
+  },
+  "the-pitt": {
+    "title": "The Pitt",
+    "published_at": "2026-12-21T20:54:48Z",
+    "modified_at": "2026-12-21T20:54:48Z",
+    "category": "streaming_charts"
+  },
+  "jumanji-open-world": {
+    "title": "Jumanji: Open World",
+    "published_at": "2026-12-21T20:54:48Z",
+    "modified_at": "2026-12-21T20:54:48Z",
+    "category": "trending"
+  },
+  "michael": {
+    "title": "Michael",
+    "published_at": "2026-12-21T20:54:48Z",
+    "modified_at": "2026-12-21T20:54:48Z",
+    "category": "ott_blockbusters"
   }
 }
