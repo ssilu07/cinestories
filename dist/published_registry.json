@@ -3856,5 +3856,29 @@
     "published_at": "2026-12-22T07:23:09Z",
     "modified_at": "2026-12-22T07:23:09Z",
     "category": "netflix_hits"
+  },
+  "dada": {
+    "title": "Dada",
+    "published_at": "2026-12-22T18:55:29Z",
+    "modified_at": "2026-12-22T18:55:29Z",
+    "category": "trending"
+  },
+  "the-dragon-letter": {
+    "title": "The Dragon Letter",
+    "published_at": "2026-12-22T18:55:29Z",
+    "modified_at": "2026-12-22T18:55:29Z",
+    "category": "trending"
+  },
+  "haganai-i-dont-have-many-friends": {
+    "title": "Haganai: I Don't Have Many Friends",
+    "published_at": "2026-12-22T18:55:29Z",
+    "modified_at": "2026-12-22T18:55:29Z",
+    "category": "trending"
+  },
+  "adolescence": {
+    "title": "Adolescence",
+    "published_at": "2026-12-22T18:55:29Z",
+    "modified_at": "2026-12-22T18:55:29Z",
+    "category": "netflix_hits"
   }
 }
