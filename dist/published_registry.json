@@ -1285,9 +1285,9 @@
   },
   "ramayana-rise-of-a-legend": {
     "title": "Ramayana: Rise of a Legend",
-    "published_at": "2026-10-22T05:51:14Z",
-    "modified_at": "2026-10-22T05:51:14Z",
-    "category": "upcoming"
+    "published_at": "2026-12-22T07:23:09Z",
+    "modified_at": "2026-12-22T07:23:09Z",
+    "category": "trending"
   },
   "spider-man-homecoming": {
     "title": "Spider-Man: Homecoming",
@@ -3838,5 +3838,23 @@
     "published_at": "2026-12-21T20:54:48Z",
     "modified_at": "2026-12-21T20:54:48Z",
     "category": "ott_blockbusters"
+  },
+  "pushpak-vimaan": {
+    "title": "Pushpak Vimaan",
+    "published_at": "2026-12-22T07:23:09Z",
+    "modified_at": "2026-12-22T07:23:09Z",
+    "category": "trending"
+  },
+  "king": {
+    "title": "King",
+    "published_at": "2026-12-22T07:23:09Z",
+    "modified_at": "2026-12-22T07:23:09Z",
+    "category": "trending"
+  },
+  "defying-destiny": {
+    "title": "Defying Destiny",
+    "published_at": "2026-12-22T07:23:09Z",
+    "modified_at": "2026-12-22T07:23:09Z",
+    "category": "netflix_hits"
   }
 }

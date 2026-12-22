@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-21T20:58:06.142638+00:00",
-  "total_stories": 639,
+  "generated_at": "2026-12-22T07:33:02.892589+00:00",
+  "total_stories": 642,
   "stories": [
+    {
+      "id": 656908,
+      "slug": "ramayana-rise-of-a-legend",
+      "title": "\u0930\u093e\u092e\u093e\u092f\u0923\u092e\u094d \u092a\u0930 \u092c\u0921\u093c\u093e \u0916\u0941\u0932\u093e\u0938\u093e: \u0938\u094b\u0936\u0932 \u092e\u0940\u0921\u093f\u092f\u093e \u092a\u0930 \u0915\u094d\u092f\u094b\u0902 \u091f\u094d\u0930\u0947\u0902\u0921 \u0915\u0930 \u0930\u0939\u093e \u0939\u0948 \u092f\u0947 \u0938\u0928\u0938\u0928\u0940\u0916\u0947\u091c \u092e\u093e\u092e\u0932\u093e? \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/ramayana-rise-of-a-legend/",
+      "category": "trending",
+      "release_date": "2026-11-05",
+      "rating": 7.3
+    },
+    {
+      "id": 1522244,
+      "slug": "pushpak-vimaan",
+      "title": "\u092a\u0941\u0937\u094d\u092a\u0915 \u0935\u093f\u092e\u093e\u0928 \u091f\u094d\u0930\u0947\u0932\u0930 \u0915\u0947 \u092b\u094d\u0930\u0947\u092e 44 \u092e\u0947\u0902 \u0935\u094b \u0916\u094c\u092b\u0928\u093e\u0915 \u0938\u0902\u0915\u0947\u0924, \u091c\u093f\u0938\u0947 99% \u0932\u094b\u0917 \u0926\u0947\u0916\u0928\u0947 \u0938\u0947 \u091a\u0942\u0915 \u0917\u090f! \ud83d\udd0d",
+      "url": "https://cinematicbites.com/stories/pushpak-vimaan/",
+      "category": "trending",
+      "release_date": "2018-08-03",
+      "rating": 6.0
+    },
+    {
+      "id": 1145110,
+      "slug": "king",
+      "title": "\u0915\u093f\u0902\u0917 \u092a\u0930 \u092c\u0921\u093c\u093e \u0916\u0941\u0932\u093e\u0938\u093e: \u0938\u094b\u0936\u0932 \u092e\u0940\u0921\u093f\u092f\u093e \u092a\u0930 \u0915\u094d\u092f\u094b\u0902 \u091f\u094d\u0930\u0947\u0902\u0921 \u0915\u0930 \u0930\u0939\u093e \u0939\u0948 \u092f\u0947 \u0938\u0928\u0938\u0928\u0940\u0916\u0947\u091c \u092e\u093e\u092e\u0932\u093e? \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/king/",
+      "category": "trending",
+      "release_date": "2026-12-24",
+      "rating": 0.0
+    },
+    {
+      "id": 310070,
+      "slug": "defying-destiny",
+      "title": "Defying Destiny Ending Explained: Climax & True Story Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/defying-destiny/",
+      "category": "netflix_hits",
+      "release_date": "2026-01-05",
+      "rating": 8.0
+    },
     {
       "id": 283220,
       "slug": "quiztopia",
@@ -3505,15 +3541,6 @@
       "category": "trending",
       "release_date": "2026-10-21",
       "rating": 6.2
-    },
-    {
-      "id": 656908,
-      "slug": "ramayana-rise-of-a-legend",
-      "title": "Ramayana Rise of a Legend: India's $100M Epic \ud83c\udff9\u2728",
-      "url": "https://cinematicbites.com/stories/ramayana-rise-of-a-legend/",
-      "category": "upcoming",
-      "release_date": "2026-11-05",
-      "rating": 0.0
     },
     {
       "id": 315635,
