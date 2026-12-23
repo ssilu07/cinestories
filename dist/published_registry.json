@@ -3880,5 +3880,29 @@
     "published_at": "2026-12-22T18:55:29Z",
     "modified_at": "2026-12-22T18:55:29Z",
     "category": "netflix_hits"
+  },
+  "aamir-khan": {
+    "title": "Aamir Khan",
+    "published_at": "2026-12-23T18:48:06Z",
+    "modified_at": "2026-12-23T18:48:06Z",
+    "category": "trending"
+  },
+  "the-alliance": {
+    "title": "The Alliance",
+    "published_at": "2026-12-23T18:48:06Z",
+    "modified_at": "2026-12-23T18:48:06Z",
+    "category": "trending"
+  },
+  "the-best-and-the-brightest": {
+    "title": "The Best and the Brightest",
+    "published_at": "2026-12-23T18:48:06Z",
+    "modified_at": "2026-12-23T18:48:06Z",
+    "category": "trending"
+  },
+  "yaiba-samurai-legend": {
+    "title": "YAIBA: Samurai Legend",
+    "published_at": "2026-12-23T18:48:06Z",
+    "modified_at": "2026-12-23T18:48:06Z",
+    "category": "netflix_hits"
   }
 }
