@@ -3904,5 +3904,29 @@
     "published_at": "2026-12-23T18:48:06Z",
     "modified_at": "2026-12-23T18:48:06Z",
     "category": "netflix_hits"
+  },
+  "i-will-find-you": {
+    "title": "I Will Find You",
+    "published_at": "2026-12-24T00:00:32Z",
+    "modified_at": "2026-12-24T00:00:32Z",
+    "category": "netflix_hits"
+  },
+  "beast-games": {
+    "title": "Beast Games",
+    "published_at": "2026-12-24T00:00:32Z",
+    "modified_at": "2026-12-24T00:00:32Z",
+    "category": "streaming_charts"
+  },
+  "club-kid": {
+    "title": "Club Kid",
+    "published_at": "2026-12-24T00:00:32Z",
+    "modified_at": "2026-12-24T00:00:32Z",
+    "category": "trending"
+  },
+  "sinners": {
+    "title": "Sinners",
+    "published_at": "2026-12-24T00:00:32Z",
+    "modified_at": "2026-12-24T00:00:32Z",
+    "category": "ott_blockbusters"
   }
 }

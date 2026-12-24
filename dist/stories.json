@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-23T18:57:41.415972+00:00",
-  "total_stories": 650,
+  "generated_at": "2026-12-24T00:05:35.425728+00:00",
+  "total_stories": 654,
   "stories": [
+    {
+      "id": 278178,
+      "slug": "i-will-find-you",
+      "title": "Who Really Pulled The Trigger in I Will Find You? 3 Clues You Missed \ud83d\udd75\ufe0f\u200d",
+      "url": "https://cinematicbites.com/stories/i-will-find-you/",
+      "category": "netflix_hits",
+      "release_date": "2026-06-18",
+      "rating": 8.1
+    },
+    {
+      "id": 249522,
+      "slug": "beast-games",
+      "title": "Beast Games Ending Decoded: The Chilling Clue 99% Of Viewers Missed \ud83e\udd2f",
+      "url": "https://cinematicbites.com/stories/beast-games/",
+      "category": "streaming_charts",
+      "release_date": "2024-12-19",
+      "rating": 7.3
+    },
+    {
+      "id": 1585239,
+      "slug": "club-kid",
+      "title": "What Really Happened at the Climax of Club Kid? The Truth Decoded \ud83d\udd0d",
+      "url": "https://cinematicbites.com/stories/club-kid/",
+      "category": "trending",
+      "release_date": "2026-11-04",
+      "rating": 7.9
+    },
+    {
+      "id": 1233413,
+      "slug": "sinners",
+      "title": "The Disturbing Climax Twist in Sinners That No One Saw Coming \ud83d\ude31",
+      "url": "https://cinematicbites.com/stories/sinners/",
+      "category": "ott_blockbusters",
+      "release_date": "2025-04-16",
+      "rating": 7.5
+    },
     {
       "id": 52763,
       "slug": "aamir-khan",
