@@ -3952,5 +3952,29 @@
     "published_at": "2026-12-24T07:09:04Z",
     "modified_at": "2026-12-24T07:09:04Z",
     "category": "ott_blockbusters"
+  },
+  "bobby-deol": {
+    "title": "Bobby Deol",
+    "published_at": "2026-12-24T18:27:20Z",
+    "modified_at": "2026-12-24T18:27:20Z",
+    "category": "trending"
+  },
+  "emily-in-paris": {
+    "title": "Emily in Paris",
+    "published_at": "2026-12-24T18:27:20Z",
+    "modified_at": "2026-12-24T18:27:20Z",
+    "category": "trending"
+  },
+  "athimanoharam": {
+    "title": "Athimanoharam",
+    "published_at": "2026-12-24T18:27:20Z",
+    "modified_at": "2026-12-24T18:27:20Z",
+    "category": "trending"
+  },
+  "perfect-match": {
+    "title": "Perfect Match",
+    "published_at": "2026-12-24T18:27:20Z",
+    "modified_at": "2026-12-24T18:27:20Z",
+    "category": "netflix_hits"
   }
 }

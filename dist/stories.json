@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-24T07:10:41.306793+00:00",
-  "total_stories": 658,
+  "generated_at": "2026-12-24T18:33:51.056419+00:00",
+  "total_stories": 662,
   "stories": [
+    {
+      "id": 77235,
+      "slug": "bobby-deol",
+      "title": "Bobby Deol Buzz Explained: The Gala Clues & 2026 Slate Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/bobby-deol/",
+      "category": "trending",
+      "release_date": "2026-12-24",
+      "rating": 8.6
+    },
+    {
+      "id": 82596,
+      "slug": "emily-in-paris",
+      "title": "Emily in Paris \u0915\u094b \u0932\u0947\u0915\u0930 \u0905\u091a\u093e\u0928\u0915 \u0915\u094d\u092f\u094b\u0902 \u092e\u091a\u093e \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u092a\u0930 \u092c\u0935\u093e\u0932? \u0935\u094b 3 \u0905\u0928\u0938\u0941\u0928\u0947 \u0916\u0941\u0932\u093e\u0938\u0947 \u091c\u094b \u0906\u092a\u0915\u094b \u0939\u093f\u0932\u093e \u0926\u0947\u0902\u0917\u0947 \ud83d\udea8",
+      "url": "https://cinematicbites.com/stories/emily-in-paris/",
+      "category": "trending",
+      "release_date": "2020-10-02",
+      "rating": 7.5
+    },
+    {
+      "id": 1504729,
+      "slug": "athimanoharam",
+      "title": "Athimanoharam Ending Explained: SI Lovelajan Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/athimanoharam/",
+      "category": "trending",
+      "release_date": "2026-12-24",
+      "rating": 0.0
+    },
+    {
+      "id": 254821,
+      "slug": "perfect-match",
+      "title": "Perfect Match Ending Explained: The Climax Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/perfect-match/",
+      "category": "netflix_hits",
+      "release_date": "2025-01-25",
+      "rating": 8.1
+    },
     {
       "id": 291496,
       "slug": "our-sticky-love",
