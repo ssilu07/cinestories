@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-25T18:35:14.361658+00:00",
-  "total_stories": 674,
+  "generated_at": "2026-12-25T23:54:57.829063+00:00",
+  "total_stories": 678,
   "stories": [
+    {
+      "id": 196950,
+      "slug": "witch-hat-atelier",
+      "title": "Witch Hat Atelier Ending Explained: The Climax Secret Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/witch-hat-atelier/",
+      "category": "netflix_hits",
+      "release_date": "2026-04-06",
+      "rating": 8.7
+    },
+    {
+      "id": 297430,
+      "slug": "purple-dahlia",
+      "title": "The 1 Insane Clue In Purple Dahlia That Flips The Whole Plot Around \ud83d\udd75\ufe0f\u200d\u2642",
+      "url": "https://cinematicbites.com/stories/purple-dahlia/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-24",
+      "rating": 9.5
+    },
+    {
+      "id": 1300926,
+      "slug": "the-angry-birds-movie-3",
+      "title": "Angry Birds 3 Ending Explained: The Fatherhood Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-angry-birds-movie-3/",
+      "category": "trending",
+      "release_date": "2026-12-23",
+      "rating": 7.4
+    },
+    {
+      "id": 575265,
+      "slug": "mission-impossible-the-final-reckoning",
+      "title": "Final Reckoning Ending: The Entity Climax Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/mission-impossible-the-final-reckoning/",
+      "category": "ott_blockbusters",
+      "release_date": "2025-05-17",
+      "rating": 7.2
+    },
     {
       "id": 190,
       "slug": "clint",

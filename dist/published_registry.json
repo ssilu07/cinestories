@@ -4048,5 +4048,29 @@
     "published_at": "2026-12-25T18:29:01Z",
     "modified_at": "2026-12-25T18:29:01Z",
     "category": "netflix_hits"
+  },
+  "witch-hat-atelier": {
+    "title": "Witch Hat Atelier",
+    "published_at": "2026-12-25T23:46:25Z",
+    "modified_at": "2026-12-25T23:46:25Z",
+    "category": "netflix_hits"
+  },
+  "purple-dahlia": {
+    "title": "Purple Dahlia",
+    "published_at": "2026-12-25T23:46:25Z",
+    "modified_at": "2026-12-25T23:46:25Z",
+    "category": "streaming_charts"
+  },
+  "the-angry-birds-movie-3": {
+    "title": "The Angry Birds Movie 3",
+    "published_at": "2026-12-25T23:46:25Z",
+    "modified_at": "2026-12-25T23:46:25Z",
+    "category": "trending"
+  },
+  "mission-impossible-the-final-reckoning": {
+    "title": "Mission: Impossible - The Final Reckoning",
+    "published_at": "2026-12-25T23:46:25Z",
+    "modified_at": "2026-12-25T23:46:25Z",
+    "category": "ott_blockbusters"
   }
 }
