@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-25T07:39:28.936282+00:00",
-  "total_stories": 670,
+  "generated_at": "2026-12-25T18:35:14.361658+00:00",
+  "total_stories": 674,
   "stories": [
+    {
+      "id": 190,
+      "slug": "clint",
+      "title": "Clint Ending Explained: The Climax Twist & 3 Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/clint/",
+      "category": "trending",
+      "release_date": "2026-12-25",
+      "rating": 8.6
+    },
+    {
+      "id": 62117,
+      "slug": "younger",
+      "title": "Younger: \u0917\u0942\u0917\u0932 \u092a\u0930 \u0905\u091a\u093e\u0928\u0915 \u0938\u0930\u094d\u091a \u092e\u0947\u0902 \u0906\u092f\u093e 500% \u0915\u093e \u0909\u091b\u093e\u0932! \u091c\u093e\u0928\u093f\u090f \u0907\u0938\u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u0940 \u0905\u0938\u0932\u0940 \u0935\u091c\u0939 \ud83c\udf7f",
+      "url": "https://cinematicbites.com/stories/younger/",
+      "category": "trending",
+      "release_date": "2015-03-31",
+      "rating": 6.9
+    },
+    {
+      "id": 66293,
+      "slug": "welcome-to-reality",
+      "title": "Welcome to Reality Ending Explained: The Climax & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/welcome-to-reality/",
+      "category": "trending",
+      "release_date": "2011-03-14",
+      "rating": 9.7
+    },
+    {
+      "id": 254474,
+      "slug": "the-princess-royal",
+      "title": "The Princess Royal Ending Explained: Shocking Betrayal Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-princess-royal/",
+      "category": "netflix_hits",
+      "release_date": "2024-06-26",
+      "rating": 7.6
+    },
     {
       "id": 1395907,
       "slug": "adhure-hum-adhure-tum",
