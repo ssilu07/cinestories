@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-25T00:00:21.161157+00:00",
-  "total_stories": 666,
+  "generated_at": "2026-12-25T07:39:28.936282+00:00",
+  "total_stories": 670,
   "stories": [
+    {
+      "id": 1395907,
+      "slug": "adhure-hum-adhure-tum",
+      "title": "Adhure Hum Adhure \u0915\u093e \u0938\u092c\u0938\u0947 \u0921\u093e\u0930\u094d\u0915 \u0938\u0940\u0915\u094d\u0930\u0947\u091f: \u0915\u094d\u0932\u093e\u0907\u092e\u0947\u0915\u094d\u0938 \u0915\u0947 \u0906\u0916\u093f\u0930\u0940 3 \u092e\u093f\u0928\u091f \u0928\u0947 \u0915\u0948\u0938\u0947 \u092a\u0932\u091f \u0926\u093f\u092f\u093e \u092a\u0942\u0930\u093e \u0916\u0947\u0932? \ud83e\ude78",
+      "url": "https://cinematicbites.com/stories/adhure-hum-adhure-tum/",
+      "category": "trending",
+      "release_date": "2026-12-24",
+      "rating": 10.0
+    },
+    {
+      "id": 299952,
+      "slug": "the-early-spring",
+      "title": "The Early Spring Ending Explained: Love, Ambition & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-early-spring/",
+      "category": "netflix_hits",
+      "release_date": "2026-08-26",
+      "rating": 8.2
+    },
+    {
+      "id": 233970,
+      "slug": "the-guangzhou-age",
+      "title": "The Guangzhou Age Season 2 Secrets: Why The Showrunners Kept This Hidden",
+      "url": "https://cinematicbites.com/stories/the-guangzhou-age/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-16",
+      "rating": 8.5
+    },
+    {
+      "id": 294484,
+      "slug": "us-in-wonderland",
+      "title": "Us in Wonderland: The Hidden Motive In Scene 4 That Changes Everything \ud83d\udd0d",
+      "url": "https://cinematicbites.com/stories/us-in-wonderland/",
+      "category": "trending",
+      "release_date": "2026-12-24",
+      "rating": 9.0
+    },
     {
       "id": 322430,
       "slug": "the-polygamist",
