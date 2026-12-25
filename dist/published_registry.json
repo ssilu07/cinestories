@@ -3976,5 +3976,29 @@
     "published_at": "2026-12-24T18:27:20Z",
     "modified_at": "2026-12-24T18:27:20Z",
     "category": "netflix_hits"
+  },
+  "the-polygamist": {
+    "title": "The Polygamist",
+    "published_at": "2026-12-24T23:58:58Z",
+    "modified_at": "2026-12-24T23:58:58Z",
+    "category": "netflix_hits"
+  },
+  "warriors-brisk-in-snow": {
+    "title": "Warriors Brisk in Snow",
+    "published_at": "2026-12-24T23:58:58Z",
+    "modified_at": "2026-12-24T23:58:58Z",
+    "category": "streaming_charts"
+  },
+  "werwulf": {
+    "title": "Werwulf",
+    "published_at": "2026-12-24T23:58:58Z",
+    "modified_at": "2026-12-24T23:58:58Z",
+    "category": "trending"
+  },
+  "red-one": {
+    "title": "Red One",
+    "published_at": "2026-12-24T23:58:58Z",
+    "modified_at": "2026-12-24T23:58:58Z",
+    "category": "ott_blockbusters"
   }
 }

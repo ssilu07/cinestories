@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-24T18:33:51.056419+00:00",
-  "total_stories": 662,
+  "generated_at": "2026-12-25T00:00:21.161157+00:00",
+  "total_stories": 666,
   "stories": [
+    {
+      "id": 322430,
+      "slug": "the-polygamist",
+      "title": "Why They Betrayed Everyone in The Polygamist: The Secret Deal Decoded \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/the-polygamist/",
+      "category": "netflix_hits",
+      "release_date": "2026-06-12",
+      "rating": 8.8
+    },
+    {
+      "id": 297921,
+      "slug": "warriors-brisk-in-snow",
+      "title": "The 1 Insane Clue In Warriors Brisk in Snow That Flips The Whole Plot Ar",
+      "url": "https://cinematicbites.com/stories/warriors-brisk-in-snow/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-17",
+      "rating": 9.0
+    },
+    {
+      "id": 1421903,
+      "slug": "werwulf",
+      "title": "What Really Happened In That Final Scene Of Werwulf? Decoded \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/werwulf/",
+      "category": "trending",
+      "release_date": "2026-12-24",
+      "rating": 7.6
+    },
+    {
+      "id": 845781,
+      "slug": "red-one",
+      "title": "Red One Ending Decoded: The Chilling Clue 99% Of Viewers Missed \ud83e\udd2f",
+      "url": "https://cinematicbites.com/stories/red-one/",
+      "category": "ott_blockbusters",
+      "release_date": "2024-10-31",
+      "rating": 6.9
+    },
     {
       "id": 77235,
       "slug": "bobby-deol",
