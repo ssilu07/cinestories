@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-26T07:10:32.509586+00:00",
-  "total_stories": 682,
+  "generated_at": "2026-12-26T17:41:38.774684+00:00",
+  "total_stories": 686,
   "stories": [
+    {
+      "id": 93193,
+      "slug": "kamal-haasan",
+      "title": "Kamal Haasan's Untold Confession: The Secret 'First Heroine' Revealed",
+      "url": "https://cinematicbites.com/stories/kamal-haasan/",
+      "category": "trending",
+      "release_date": "2026-12-26",
+      "rating": 8.6
+    },
+    {
+      "id": 217553,
+      "slug": "the-trauma-code-heroes-on-call",
+      "title": "The Trauma Code Ending Explained: Clues & Climax Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-trauma-code-heroes-on-call/",
+      "category": "netflix_hits",
+      "release_date": "2025-01-24",
+      "rating": 8.5
+    },
+    {
+      "id": 295420,
+      "slug": "the-vermilion-mask",
+      "title": "The 1 Insane Clue In The Vermilion Mask That Flips The Whole Plot Around",
+      "url": "https://cinematicbites.com/stories/the-vermilion-mask/",
+      "category": "streaming_charts",
+      "release_date": "2026-10-10",
+      "rating": 7.9
+    },
+    {
+      "id": 320909,
+      "slug": "firefly-wedding",
+      "title": "Firefly Wedding Season 2 Secrets: Why The Showrunners Kept This Hidden \ud83d\udd25",
+      "url": "https://cinematicbites.com/stories/firefly-wedding/",
+      "category": "trending",
+      "release_date": "2026-10-09",
+      "rating": 8.7
+    },
     {
       "id": 259837,
       "slug": "the-wonderfools",

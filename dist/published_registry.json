@@ -4096,5 +4096,29 @@
     "published_at": "2026-12-26T07:02:11Z",
     "modified_at": "2026-12-26T07:02:11Z",
     "category": "ott_blockbusters"
+  },
+  "kamal-haasan": {
+    "title": "Kamal Haasan",
+    "published_at": "2026-12-26T17:29:03Z",
+    "modified_at": "2026-12-26T17:29:03Z",
+    "category": "trending"
+  },
+  "the-trauma-code-heroes-on-call": {
+    "title": "The Trauma Code: Heroes on Call",
+    "published_at": "2026-12-26T17:29:03Z",
+    "modified_at": "2026-12-26T17:29:03Z",
+    "category": "netflix_hits"
+  },
+  "the-vermilion-mask": {
+    "title": "The Vermilion Mask",
+    "published_at": "2026-12-26T17:29:03Z",
+    "modified_at": "2026-12-26T17:29:03Z",
+    "category": "streaming_charts"
+  },
+  "firefly-wedding": {
+    "title": "Firefly Wedding",
+    "published_at": "2026-12-26T17:29:03Z",
+    "modified_at": "2026-12-26T17:29:03Z",
+    "category": "trending"
   }
 }
