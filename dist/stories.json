@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-25T23:54:57.829063+00:00",
-  "total_stories": 678,
+  "generated_at": "2026-12-26T07:10:32.509586+00:00",
+  "total_stories": 682,
   "stories": [
+    {
+      "id": 259837,
+      "slug": "the-wonderfools",
+      "title": "The WONDERfools Ending Explained: Climax Twist & Powers Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-wonderfools/",
+      "category": "netflix_hits",
+      "release_date": "2026-05-15",
+      "rating": 8.7
+    },
+    {
+      "id": 302986,
+      "slug": "on-your-ground",
+      "title": "On Your Ground Season Finale Shock: What That Final Stinger Really Means",
+      "url": "https://cinematicbites.com/stories/on-your-ground/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-25",
+      "rating": 0.0
+    },
+    {
+      "id": 1579433,
+      "slug": "mission-cross-2",
+      "title": "Did They Actually Survive? Mission: Cross 2 Mind-Bending Theory Decoded ",
+      "url": "https://cinematicbites.com/stories/mission-cross-2/",
+      "category": "trending",
+      "release_date": "2026-12-25",
+      "rating": 7.5
+    },
+    {
+      "id": 1301421,
+      "slug": "the-sheep-detectives",
+      "title": "What Really Happened In That Final Scene Of The Sheep Detectives? Decode",
+      "url": "https://cinematicbites.com/stories/the-sheep-detectives/",
+      "category": "ott_blockbusters",
+      "release_date": "2026-04-30",
+      "rating": 7.8
+    },
     {
       "id": 196950,
       "slug": "witch-hat-atelier",
