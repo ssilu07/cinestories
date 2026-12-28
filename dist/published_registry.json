@@ -4120,5 +4120,29 @@
     "published_at": "2026-12-26T17:29:03Z",
     "modified_at": "2026-12-26T17:29:03Z",
     "category": "trending"
+  },
+  "irandu-vaanam": {
+    "title": "Irandu Vaanam",
+    "published_at": "2026-12-28T07:51:12Z",
+    "modified_at": "2026-12-28T07:51:12Z",
+    "category": "trending"
+  },
+  "ram-gopal-varma-ki-aag": {
+    "title": "Ram Gopal Varma Ki Aag",
+    "published_at": "2026-12-28T07:51:12Z",
+    "modified_at": "2026-12-28T07:51:12Z",
+    "category": "trending"
+  },
+  "the-\u00e5re-murders": {
+    "title": "The \u00c5re Murders",
+    "published_at": "2026-12-28T07:51:12Z",
+    "modified_at": "2026-12-28T07:51:12Z",
+    "category": "netflix_hits"
+  },
+  "the-other-bennet-sister": {
+    "title": "The Other Bennet Sister",
+    "published_at": "2026-12-28T07:51:12Z",
+    "modified_at": "2026-12-28T07:51:12Z",
+    "category": "streaming_charts"
   }
 }

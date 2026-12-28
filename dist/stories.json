@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-26T17:41:38.774684+00:00",
-  "total_stories": 686,
+  "generated_at": "2026-12-28T07:59:29.026852+00:00",
+  "total_stories": 690,
   "stories": [
+    {
+      "id": 1318314,
+      "slug": "irandu-vaanam",
+      "title": "Irandu Vaanam \u0915\u0940 \u0915\u092e\u093e\u0908 \u0926\u0947\u0916\u0915\u0930 \u091f\u094d\u0930\u0947\u0921 \u090f\u0928\u093e\u0932\u093f\u0938\u094d\u091f\u094d\u0938 \u0938\u0928\u094d\u0928: \u0915\u094d\u092f\u093e \u091b\u093f\u092a\u093e\u092f\u093e \u091c\u093e \u0930\u0939\u093e \u0939\u0948 \u0905\u0938\u0932\u0940 \u0906\u0902\u0915\u0921\u093c\u093e? \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/irandu-vaanam/",
+      "category": "trending",
+      "release_date": "2026-12-25",
+      "rating": 0.0
+    },
+    {
+      "id": 31248,
+      "slug": "ram-gopal-varma-ki-aag",
+      "title": "RGV Ki Aag Ending Explained: Babban's Fate & Climax Twists \u26a1",
+      "url": "https://cinematicbites.com/stories/ram-gopal-varma-ki-aag/",
+      "category": "trending",
+      "release_date": "2007-08-31",
+      "rating": 2.3
+    },
+    {
+      "id": 224021,
+      "slug": "the-\u00e5re-murders",
+      "title": "The Horrific True Story Behind The \u00c5re Murders: What They Kept Secret \ud83e\ude78",
+      "url": "https://cinematicbites.com/stories/the-\u00e5re-murders/",
+      "category": "netflix_hits",
+      "release_date": "2025-02-06",
+      "rating": 6.7
+    },
+    {
+      "id": 273866,
+      "slug": "the-other-bennet-sister",
+      "title": "The Other Bennet Sister Season Finale Shock: What That Final Stinger Rea",
+      "url": "https://cinematicbites.com/stories/the-other-bennet-sister/",
+      "category": "streaming_charts",
+      "release_date": "2026-03-15",
+      "rating": 8.3
+    },
     {
       "id": 93193,
       "slug": "kamal-haasan",
