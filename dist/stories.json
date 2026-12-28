@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-28T07:59:29.026852+00:00",
-  "total_stories": 690,
+  "generated_at": "2026-12-28T22:17:03.073086+00:00",
+  "total_stories": 694,
   "stories": [
+    {
+      "id": 7979,
+      "slug": "india-a-love-story",
+      "title": "India: A Love Story Ending Explained: Climax & Shocking Secrets \u26a1",
+      "url": "https://cinematicbites.com/stories/india-a-love-story/",
+      "category": "trending",
+      "release_date": "2009-01-19",
+      "rating": 7.5
+    },
+    {
+      "id": 1889450,
+      "slug": "r\u00e9cap-2026",
+      "title": "R\u00e9cap 2026 Ending Explained: The Final Gag & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/r\u00e9cap-2026/",
+      "category": "trending",
+      "release_date": "2026-12-22",
+      "rating": 0.0
+    },
+    {
+      "id": 245312,
+      "slug": "a-man-on-the-inside",
+      "title": "A Man on the Inside Ending Explained: The Culprit Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/a-man-on-the-inside/",
+      "category": "netflix_hits",
+      "release_date": "2024-11-21",
+      "rating": 7.4
+    },
+    {
+      "id": 334919,
+      "slug": "call-the-midwife-sisters-in-arms",
+      "title": "Sisters in Arms Ending Explained: Blitz Climax Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/call-the-midwife-sisters-in-arms/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-25",
+      "rating": 7.0
+    },
     {
       "id": 1318314,
       "slug": "irandu-vaanam",

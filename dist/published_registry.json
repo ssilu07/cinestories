@@ -4144,5 +4144,29 @@
     "published_at": "2026-12-28T07:51:12Z",
     "modified_at": "2026-12-28T07:51:12Z",
     "category": "streaming_charts"
+  },
+  "india-a-love-story": {
+    "title": "India: A Love Story",
+    "published_at": "2026-12-28T22:07:34Z",
+    "modified_at": "2026-12-28T22:07:34Z",
+    "category": "trending"
+  },
+  "r\u00e9cap-2026": {
+    "title": "R\u00e9cap 2026",
+    "published_at": "2026-12-28T22:07:34Z",
+    "modified_at": "2026-12-28T22:07:34Z",
+    "category": "trending"
+  },
+  "a-man-on-the-inside": {
+    "title": "A Man on the Inside",
+    "published_at": "2026-12-28T22:07:34Z",
+    "modified_at": "2026-12-28T22:07:34Z",
+    "category": "netflix_hits"
+  },
+  "call-the-midwife-sisters-in-arms": {
+    "title": "Call the Midwife: Sisters in Arms",
+    "published_at": "2026-12-28T22:07:34Z",
+    "modified_at": "2026-12-28T22:07:34Z",
+    "category": "streaming_charts"
   }
 }
