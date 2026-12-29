@@ -4168,5 +4168,29 @@
     "published_at": "2026-12-28T22:07:34Z",
     "modified_at": "2026-12-28T22:07:34Z",
     "category": "streaming_charts"
+  },
+  "baki-dou-the-invincible-samurai": {
+    "title": "BAKI-DOU: The Invincible Samurai",
+    "published_at": "2026-12-29T07:56:24Z",
+    "modified_at": "2026-12-29T07:56:24Z",
+    "category": "netflix_hits"
+  },
+  "3-body-problem": {
+    "title": "3 Body Problem",
+    "published_at": "2026-12-29T07:56:24Z",
+    "modified_at": "2026-12-29T07:56:24Z",
+    "category": "streaming_charts"
+  },
+  "the-debut": {
+    "title": "The Debut",
+    "published_at": "2026-12-29T07:56:24Z",
+    "modified_at": "2026-12-29T07:56:24Z",
+    "category": "trending"
+  },
+  "flow": {
+    "title": "Flow",
+    "published_at": "2026-12-29T07:56:24Z",
+    "modified_at": "2026-12-29T07:56:24Z",
+    "category": "ott_blockbusters"
   }
 }

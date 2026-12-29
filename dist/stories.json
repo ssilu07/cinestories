@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-28T22:17:03.073086+00:00",
-  "total_stories": 694,
+  "generated_at": "2026-12-29T08:06:08.612844+00:00",
+  "total_stories": 698,
   "stories": [
+    {
+      "id": 300054,
+      "slug": "baki-dou-the-invincible-samurai",
+      "title": "Baki-Dou Ending Explained: Musashi Climax & Season 2 Clues \u26a1",
+      "url": "https://cinematicbites.com/stories/baki-dou-the-invincible-samurai/",
+      "category": "netflix_hits",
+      "release_date": "2026-02-26",
+      "rating": 9.0
+    },
+    {
+      "id": 108545,
+      "slug": "3-body-problem",
+      "title": "What Really Happened In That Final Scene Of 3 Body Problem? Decoded \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/3-body-problem/",
+      "category": "streaming_charts",
+      "release_date": "2024-03-21",
+      "rating": 7.5
+    },
+    {
+      "id": 1391239,
+      "slug": "the-debut",
+      "title": "Why The Final Scene in The Debut Left Audiences In Complete Shock \u26a1",
+      "url": "https://cinematicbites.com/stories/the-debut/",
+      "category": "trending",
+      "release_date": "2026-12-10",
+      "rating": 7.2
+    },
+    {
+      "id": 823219,
+      "slug": "flow",
+      "title": "The 1 Insane Clue In Flow That Flips The Whole Plot Around \ud83d\udd75\ufe0f\u200d\u2642\ufe0f",
+      "url": "https://cinematicbites.com/stories/flow/",
+      "category": "ott_blockbusters",
+      "release_date": "2024-08-29",
+      "rating": 8.0
+    },
     {
       "id": 7979,
       "slug": "india-a-love-story",
