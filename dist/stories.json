@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-29T08:06:08.612844+00:00",
-  "total_stories": 698,
+  "generated_at": "2026-12-29T19:52:00.872053+00:00",
+  "total_stories": 702,
   "stories": [
+    {
+      "id": 1508168,
+      "slug": "bethlehem-kudumba-unit",
+      "title": "Bethlehem Kudumba Unit Ending Explained: Justin's Choice Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/bethlehem-kudumba-unit/",
+      "category": "trending",
+      "release_date": "2026-08-21",
+      "rating": 8.3
+    },
+    {
+      "id": 226831,
+      "slug": "hi-producer",
+      "title": "Hi Producer Ending Explained: The Climax Twist & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/hi-producer/",
+      "category": "trending",
+      "release_date": "2023-05-20",
+      "rating": 4.0
+    },
+    {
+      "id": 262928,
+      "slug": "love-in-the-clouds",
+      "title": "Why They Betrayed Everyone in Love in the Clouds: The Secret Deal Decode",
+      "url": "https://cinematicbites.com/stories/love-in-the-clouds/",
+      "category": "netflix_hits",
+      "release_date": "2025-10-08",
+      "rating": 8.9
+    },
+    {
+      "id": 342075,
+      "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw",
+      "title": "The 1 Insane Clue In Disney Twisted-Wonderland That Flips The Whole Plot",
+      "url": "https://cinematicbites.com/stories/disney-twisted-wonderland-the-animation-episode-of-savanaclaw/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-23",
+      "rating": 0.0
+    },
     {
       "id": 300054,
       "slug": "baki-dou-the-invincible-samurai",
