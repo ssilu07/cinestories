@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-29T19:52:00.872053+00:00",
-  "total_stories": 702,
+  "generated_at": "2026-12-30T01:23:11.693296+00:00",
+  "total_stories": 706,
   "stories": [
+    {
+      "id": 1578079,
+      "slug": "dorothy",
+      "title": "Dorothy Ending Explained: The Climax Twist & 3 Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/dorothy/",
+      "category": "trending",
+      "release_date": "2026-09-25",
+      "rating": 7.9
+    },
+    {
+      "id": 256323,
+      "slug": "leviathan",
+      "title": "Leviathan Ending Explained: The Airship Twist & Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/leviathan/",
+      "category": "netflix_hits",
+      "release_date": "2025-07-10",
+      "rating": 6.4
+    },
+    {
+      "id": 243360,
+      "slug": "ludwig",
+      "title": "Ludwig Ending Explained: Climax Twist & Season 2 Clues \u26a1",
+      "url": "https://cinematicbites.com/stories/ludwig/",
+      "category": "streaming_charts",
+      "release_date": "2024-09-25",
+      "rating": 7.8
+    },
+    {
+      "id": 1440769,
+      "slug": "the-beekeeper-2",
+      "title": "The Beekeeper 2: The Rogue Hive Twist Explained \u26a1",
+      "url": "https://cinematicbites.com/stories/the-beekeeper-2/",
+      "category": "trending",
+      "release_date": "2027-01-13",
+      "rating": 0.0
+    },
     {
       "id": 1508168,
       "slug": "bethlehem-kudumba-unit",
