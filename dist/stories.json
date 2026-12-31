@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-30T01:23:11.693296+00:00",
-  "total_stories": 706,
+  "generated_at": "2026-12-31T07:56:55.167865+00:00",
+  "total_stories": 710,
   "stories": [
+    {
+      "id": 9783,
+      "slug": "sublime",
+      "title": "Sublime Ending Explained: What Really Happened to George? \u26a1",
+      "url": "https://cinematicbites.com/stories/sublime/",
+      "category": "trending",
+      "release_date": "2007-06-15",
+      "rating": 5.3
+    },
+    {
+      "id": 82115,
+      "slug": "yeh-hai-mohabbatein",
+      "title": "Yeh Hai Mohabbatein Climax Explained: The Secret Truth Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/yeh-hai-mohabbatein/",
+      "category": "trending",
+      "release_date": "2013-12-02",
+      "rating": 8.0
+    },
+    {
+      "id": 1544033,
+      "slug": "asareeri",
+      "title": "Asareeri Ending Explained: The Eerie Voice & Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/asareeri/",
+      "category": "trending",
+      "release_date": "",
+      "rating": 0.0
+    },
+    {
+      "id": 300527,
+      "slug": "did-someone-happen-to-mention-me",
+      "title": "Did Someone Happen to Mention Me? Ending Explained & Clues \u26a1",
+      "url": "https://cinematicbites.com/stories/did-someone-happen-to-mention-me/",
+      "category": "netflix_hits",
+      "release_date": "2026-10-22",
+      "rating": 8.1
+    },
     {
       "id": 1578079,
       "slug": "dorothy",
