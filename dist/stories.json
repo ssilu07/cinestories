@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-31T07:56:55.167865+00:00",
-  "total_stories": 710,
+  "generated_at": "2026-12-31T19:43:01.115311+00:00",
+  "total_stories": 714,
   "stories": [
+    {
+      "id": 1469935,
+      "slug": "vicky-kaushal",
+      "title": "Vicky Kaushal Shocking Reveal: Unfiltered Truth Behind The Buzz \u26a1",
+      "url": "https://cinematicbites.com/stories/vicky-kaushal/",
+      "category": "trending",
+      "release_date": "2026-12-31",
+      "rating": 8.6
+    },
+    {
+      "id": 447332,
+      "slug": "a-quiet-place",
+      "title": "A Quiet Place Ending Explained: 3 Clues You Missed \u26a1",
+      "url": "https://cinematicbites.com/stories/a-quiet-place/",
+      "category": "trending",
+      "release_date": "2018-04-03",
+      "rating": 7.4
+    },
+    {
+      "id": 108215,
+      "slug": "allu-arjun",
+      "title": "Allu Arjun \u0915\u094b \u0932\u0947\u0915\u0930 \u0905\u091a\u093e\u0928\u0915 \u0915\u094d\u092f\u094b\u0902 \u092e\u091a\u093e \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u092a\u0930 \u092c\u0935\u093e\u0932? \u0935\u094b 3 \u0905\u0928\u0938\u0941\u0928\u0947 \u0916\u0941\u0932\u093e\u0938\u0947 \u091c\u094b \u0906\u092a\u0915\u094b \u0939\u093f\u0932\u093e \u0926\u0947\u0902\u0917\u0947 \ud83d\udea8",
+      "url": "https://cinematicbites.com/stories/allu-arjun/",
+      "category": "trending",
+      "release_date": "2026-12-31",
+      "rating": 8.6
+    },
+    {
+      "id": 283647,
+      "slug": "screwballs",
+      "title": "Screwballs Season Finale Shock: What That Final Stinger Really Means \u26a1",
+      "url": "https://cinematicbites.com/stories/screwballs/",
+      "category": "netflix_hits",
+      "release_date": "2025-02-23",
+      "rating": 7.7
+    },
     {
       "id": 9783,
       "slug": "sublime",
