@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2026-12-31T19:43:01.115311+00:00",
-  "total_stories": 714,
+  "generated_at": "2027-01-01T01:28:19.977265+00:00",
+  "total_stories": 718,
   "stories": [
+    {
+      "id": 1790604,
+      "slug": "manoj-muntashir",
+      "title": "Manoj Muntashir \u0915\u094b \u0932\u0947\u0915\u0930 \u0905\u091a\u093e\u0928\u0915 \u0915\u094d\u092f\u094b\u0902 \u092e\u091a\u093e \u0907\u0902\u091f\u0930\u0928\u0947\u091f \u092a\u0930 \u092c\u0935\u093e\u0932? \u0935\u094b 3 \u0905\u0928\u0938\u0941\u0928\u0947 \u0916\u0941\u0932\u093e\u0938\u0947 \u091c\u094b \u0906\u092a\u0915\u094b \u0939\u093f\u0932\u093e \u0926\u0947\u0902\u0917\u0947 \ud83d\udea8",
+      "url": "https://cinematicbites.com/stories/manoj-muntashir/",
+      "category": "trending",
+      "release_date": "2027-01-01",
+      "rating": 8.6
+    },
+    {
+      "id": 261868,
+      "slug": "witch-watch",
+      "title": "Why They Betrayed Everyone in Witch Watch: The Secret Deal Decoded \ud83d\udca5",
+      "url": "https://cinematicbites.com/stories/witch-watch/",
+      "category": "netflix_hits",
+      "release_date": "2025-04-06",
+      "rating": 7.6
+    },
+    {
+      "id": 290897,
+      "slug": "we-live-in-nanjing",
+      "title": "The 1 Insane Clue In We Live in Nanjing That Flips The Whole Plot Around",
+      "url": "https://cinematicbites.com/stories/we-live-in-nanjing/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-31",
+      "rating": 8.7
+    },
+    {
+      "id": 1325734,
+      "slug": "the-drama",
+      "title": "What Really Happened at the Climax of The Drama? The Truth Decoded \ud83d\udd0d",
+      "url": "https://cinematicbites.com/stories/the-drama/",
+      "category": "trending",
+      "release_date": "2026-04-01",
+      "rating": 6.9
+    },
     {
       "id": 1469935,
       "slug": "vicky-kaushal",
