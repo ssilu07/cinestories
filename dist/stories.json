@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2027-01-01T01:28:19.977265+00:00",
-  "total_stories": 718,
+  "generated_at": "2027-01-01T19:44:59.230353+00:00",
+  "total_stories": 722,
   "stories": [
+    {
+      "id": 1504630,
+      "slug": "mysaa",
+      "title": "Mysaa Ending Explained: Killer Identity & Climax Twist Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/mysaa/",
+      "category": "trending",
+      "release_date": "2027-01-01",
+      "rating": 0.0
+    },
+    {
+      "id": 259819,
+      "slug": "rooster-fighter",
+      "title": "Rooster Fighter Ending Explained: Climax Clues & Season 2 Fate \u26a1",
+      "url": "https://cinematicbites.com/stories/rooster-fighter/",
+      "category": "netflix_hits",
+      "release_date": "2026-03-15",
+      "rating": 8.6
+    },
+    {
+      "id": 339650,
+      "slug": "the-day",
+      "title": "The Day Ending Explained: Voxley's Secret Alliance Revealed \u26a1",
+      "url": "https://cinematicbites.com/stories/the-day/",
+      "category": "streaming_charts",
+      "release_date": "2026-12-31",
+      "rating": 5.7
+    },
+    {
+      "id": 1433568,
+      "slug": "the-rope-curse-4-kuntilanak",
+      "title": "The Rope Curse 4 Ending Explained: Kuntilanak Climax Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-rope-curse-4-kuntilanak/",
+      "category": "trending",
+      "release_date": "2026-08-27",
+      "rating": 4.5
+    },
     {
       "id": 1790604,
       "slug": "manoj-muntashir",

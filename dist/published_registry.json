@@ -4312,5 +4312,29 @@
     "published_at": "2027-01-01T01:15:53Z",
     "modified_at": "2027-01-01T01:15:53Z",
     "category": "trending"
+  },
+  "mysaa": {
+    "title": "Mysaa",
+    "published_at": "2027-01-01T19:35:02Z",
+    "modified_at": "2027-01-01T19:35:02Z",
+    "category": "trending"
+  },
+  "rooster-fighter": {
+    "title": "Rooster Fighter",
+    "published_at": "2027-01-01T19:35:02Z",
+    "modified_at": "2027-01-01T19:35:02Z",
+    "category": "netflix_hits"
+  },
+  "the-day": {
+    "title": "The Day",
+    "published_at": "2027-01-01T19:35:02Z",
+    "modified_at": "2027-01-01T19:35:02Z",
+    "category": "streaming_charts"
+  },
+  "the-rope-curse-4-kuntilanak": {
+    "title": "The Rope Curse 4: Kuntilanak",
+    "published_at": "2027-01-01T19:35:02Z",
+    "modified_at": "2027-01-01T19:35:02Z",
+    "category": "trending"
   }
 }
