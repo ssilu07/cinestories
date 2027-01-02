@@ -2,9 +2,45 @@
   "site_name": "CinematicBites",
   "domain": "https://cinematicbites.com",
   "lang": "en",
-  "generated_at": "2027-01-02T01:18:09.199501+00:00",
-  "total_stories": 726,
+  "generated_at": "2027-01-02T18:03:18.055536+00:00",
+  "total_stories": 730,
   "stories": [
+    {
+      "id": 12259,
+      "slug": "sholay",
+      "title": "Sholay Ending Explained: The Banned Climax & Hidden Clues \u26a1",
+      "url": "https://cinematicbites.com/stories/sholay/",
+      "category": "trending",
+      "release_date": "1975-08-15",
+      "rating": 7.1
+    },
+    {
+      "id": 220269,
+      "slug": "the-prisoner-of-beauty",
+      "title": "The Prisoner of Beauty Ending Explained: 3 Clues Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-prisoner-of-beauty/",
+      "category": "netflix_hits",
+      "release_date": "2025-05-13",
+      "rating": 8.1
+    },
+    {
+      "id": 284029,
+      "slug": "the-cat-and-the-dragon",
+      "title": "The Cat and the Dragon Ending: Uncle Wings' Fate Decoded \u26a1",
+      "url": "https://cinematicbites.com/stories/the-cat-and-the-dragon/",
+      "category": "streaming_charts",
+      "release_date": "2026-07-04",
+      "rating": 8.1
+    },
+    {
+      "id": 1720486,
+      "slug": "lilo-scratch",
+      "title": "Lilo & Scratch Ending Decoded: Is Scratch Another Alien? \u26a1",
+      "url": "https://cinematicbites.com/stories/lilo-scratch/",
+      "category": "trending",
+      "release_date": "2026-11-25",
+      "rating": 6.8
+    },
     {
       "id": 1581261,
       "slug": "do-you-still-remember-or-have-you-forgotten",

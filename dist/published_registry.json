@@ -4360,5 +4360,29 @@
     "published_at": "2027-01-02T01:07:11Z",
     "modified_at": "2027-01-02T01:07:11Z",
     "category": "trending"
+  },
+  "sholay": {
+    "title": "Sholay",
+    "published_at": "2027-01-02T17:59:57Z",
+    "modified_at": "2027-01-02T17:59:57Z",
+    "category": "trending"
+  },
+  "the-prisoner-of-beauty": {
+    "title": "The Prisoner of Beauty",
+    "published_at": "2027-01-02T17:59:57Z",
+    "modified_at": "2027-01-02T17:59:57Z",
+    "category": "netflix_hits"
+  },
+  "the-cat-and-the-dragon": {
+    "title": "The Cat and the Dragon",
+    "published_at": "2027-01-02T17:59:57Z",
+    "modified_at": "2027-01-02T17:59:57Z",
+    "category": "streaming_charts"
+  },
+  "lilo-scratch": {
+    "title": "Lilo & Scratch",
+    "published_at": "2027-01-02T17:59:57Z",
+    "modified_at": "2027-01-02T17:59:57Z",
+    "category": "trending"
   }
 }
